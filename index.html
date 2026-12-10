@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZ Builders Website Preview</title>
+<meta name="claude:search" content="Preview of a premium real estate developer website for AZ Builders in Mysuru. Visitors browse placeholder developments, filter by property type, use a property finder, explore a schematic city map, view a gallery and send an enquiry. Ivory and charcoal editorial layout with champagne gold accents and architectural line drawings. Includes project detail pages and a content verification checklist.">
+<meta name="description" content="AZ Builders develops thoughtfully planned homes, villas, plots and commercial spaces in Mysuru, Karnataka. Explore developments and enquire with our team.">
+<link rel="canonical" href="https://azbuilders.in/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 912 912'%3E%3Crect width='912' height='912' fill='%2317181A'/%3E%3Cpath transform='translate(72 190) scale(.84)' fill='%23DCCBA6' fill-rule='evenodd' d='M602 251L477 295L360 40L288 40L41 602L108 602L152 527L292 450L432 399L442 420L356 602L430 602ZM322 152L408 331L237 432L204 435L192 403L303 171ZM444 40L481 108L738 108L512 604L871 604L871 534L640 534L865 40Z'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#17181A">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://azbuilders.in/">
+<meta property="og:site_name" content="AZ Builders">
+<meta property="og:image" content="https://azbuilders.in/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="AZ Builders | Real estate development in Mysuru">
+<meta property="og:description" content="Spaces that shape the way you live. Thoughtfully envisioned, carefully developed, built around the future of Mysuru.">
+<meta property="og:locale" content="en_IN">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AZ Builders","url":"https://azbuilders.in/","logo":"https://azbuilders.in/hero-poster.jpg","description":"Real estate developer in Mysuru, Karnataka","address":{"@type":"PostalAddress","addressLocality":"Mysuru","addressRegion":"Karnataka","addressCountry":"IN"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=Anton&display=swap" rel="stylesheet">
+<style>
+/* Plan: an architect's drawing set. Ivory sheets and charcoal plates alternate; hairlines, sheet numbers and
+   title blocks carry the structure; one high-contrast serif does the talking; gold is used like a pencil mark. */
+:root{
+  --ivory:#F4EFE6; --paper:#EAE3D5; --ink:#17181A; --ink-2:#222326; --stone:#6B665C; --mist:#A9A398;
+  --gold:#B89B6A; --gold-deep:#86703F; --gold-soft:#DCCBA6; --line:rgba(23,24,26,.16); --line-d:rgba(244,239,230,.16);
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif; --sans:"Jost","Futura","Century Gothic","Avenir Next",sans-serif;
+  --gut:clamp(20px,5vw,72px); color-scheme:light;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:hidden}
+img,svg{max-width:100%;display:block} a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,p{margin:0} h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5.6vw,84px);line-height:1.02} em{font-style:italic}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{padding-inline:var(--gut)} .dark{background:var(--ink);color:var(--ivory)}
+.eyebrow{font:500 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);display:flex;gap:14px;align-items:center}
+.dark .eyebrow{color:var(--gold-soft)} .eyebrow::after{content:"";height:1px;width:56px;background:currentColor;opacity:.6}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border:1px solid var(--ink);background:var(--ink);color:var(--ivory);font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.btn:hover{background:var(--gold-deep);border-color:var(--gold-deep)} .btn i{font-style:normal;transition:transform .3s} .btn:hover i{transform:translateX(5px)}
+.btn.ghost{background:transparent;color:var(--ink)} .btn.ghost:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.dark .btn,.btn.light{background:var(--ivory);color:var(--ink);border-color:var(--ivory)} .dark .btn:hover,.btn.light:hover{background:var(--gold-soft);border-color:var(--gold-soft);color:var(--ink)}
+.dark .btn.ghost{background:transparent;color:var(--ivory);border-color:var(--line-d)} .dark .btn.ghost:hover{background:var(--ivory);color:var(--ink)}
+.tbv{display:inline-block;font:500 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:5px 8px;border:1px dashed var(--gold-deep);color:var(--gold-deep);vertical-align:middle;white-space:nowrap}
+.dark .tbv{border-color:var(--gold-soft);color:var(--gold-soft)}
+.plate{margin:0;position:relative;overflow:hidden;background:var(--ink-2)} .plate svg{width:100%;height:100%;position:absolute;inset:0}
+.plate figcaption{position:absolute;left:12px;bottom:10px;font:500 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ivory);background:rgba(23,24,26,.62);padding:6px 8px}
+.pre{opacity:0;transform:translateY(26px)} .rev{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+section{position:relative} .sheet{display:flex;justify-content:space-between;gap:16px;font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--stone);padding:18px var(--gut);border-top:1px solid var(--line)}
+.dark .sheet{color:var(--mist);border-color:var(--line-d)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px var(--gut);color:var(--ivory);transition:background .4s,color .4s,padding .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(244,239,230,.94);backdrop-filter:blur(10px);color:var(--ink);padding-block:12px;border-color:var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none} .brand svg{width:46px;height:32px;flex:none} .brand span{display:grid;gap:5px} .brand b{font:500 15px/1 var(--sans);letter-spacing:.16em;white-space:nowrap} .brand small{font:400 8.5px/1 var(--sans);letter-spacing:.2em;color:var(--gold);white-space:nowrap} .nav .brand small{display:none}
+.nav ul{display:flex;gap:clamp(14px,2.2vw,34px);list-style:none;margin:0;padding:0} .nav ul a{font:400 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:8px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s}
+.nav ul a:hover,.nav ul a.on{background-size:100% 1px}
+.nav .cta{border:1px solid currentColor;border-radius:40px;padding:12px 22px;font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .3s,color .3s}
+.nav .cta:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.burger{display:none;background:none;border:0;padding:10px;margin-right:-10px} .burger span{display:block;width:26px;height:1px;background:currentColor;margin:7px 0;transition:transform .3s}
+.menu{position:fixed;inset:0;z-index:49;background:var(--ink);color:var(--ivory);padding:110px var(--gut) 40px;display:flex;flex-direction:column;gap:6px;transform:translateY(-100%);transition:transform .6s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.menu.open{transform:none;visibility:visible} .menu a{font:400 clamp(34px,9vw,52px)/1.2 var(--serif);text-decoration:none;border-bottom:1px solid var(--line-d);padding:10px 0;display:flex;justify-content:space-between;align-items:baseline} .menu a small{font:400 12px var(--sans);letter-spacing:.2em;color:var(--gold-soft)}
+.menu-open .nav{color:var(--ivory);background:transparent;border-color:transparent} .menu-open .burger span:first-child{transform:translateY(4px) rotate(45deg)} .menu-open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
+@media (max-width:980px){.nav ul,.nav .cta{display:none}.burger{display:block}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--ivory);border:1px solid var(--gold);padding:12px 16px;text-decoration:none;font:500 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;transition:background .3s,color .3s} .wa:hover{background:var(--gold);color:var(--ink)} .wa svg{width:18px;height:18px}
+@media (max-width:560px){.wa span{display:none}.wa{padding:13px}}
+.nocontact .wa,.nocontact .wa-only{display:none!important}
+.view{transition:opacity .45s} .view.out{opacity:0}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="azGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2CC9A"/><stop offset=".5" stop-color="#B89B6A"/><stop offset="1" stop-color="#8F7443"/></linearGradient>
+<symbol id="azMark" viewBox="36 34 842 576"><path fill="url(#azGold)" fill-rule="evenodd" d="M602 251L477 295L360 40L288 40L41 602L108 602L152 527L292 450L432 399L442 420L356 602L430 602ZM322 152L408 331L237 432L204 435L192 403L303 171ZM444 40L481 108L738 108L512 604L871 604L871 534L640 534L865 40Z"/></symbol></defs></svg>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="AZ Builders home"><svg role="img" aria-label="AZ Builders logo"><use href="#azMark"/></svg><span><b>AZ BUILDERS</b><small>REAL ESTATE DEVELOPERS</small></span></a>
+  <nav aria-label="Primary"><ul>
+    <li><a href="#developments">Projects</a></li><li><a href="#about">About</a></li><li><a href="#process">Our Process</a></li>
+    <li><a href="#why">Why AZ</a></li><li><a href="#enquire">Contact</a></li>
+  </ul></nav>
+  <a class="cta" href="#enquire">Enquire now ↗</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="menu" id="menu">
+  <a href="#developments">Projects <small>03</small></a><a href="#about">About <small>02</small></a><a href="#process">Our Process <small>05</small></a>
+  <a href="#why">Why AZ <small>06</small></a><a href="#gallery">Gallery <small>08</small></a><a href="#enquire">Contact <small>10</small></a>
+</div>
+<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 20.5l1.3-4.6A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3 2.5 6 6 6.5l1.3-1.5-2-1-1 .8c-1-.4-2-1.400-2.400-2.400l.8-1-1-2z"/></svg><span>WhatsApp</span></a>
+
+<main id="view-home" class="view">
+
+<!-- 01 HERO -->
+<style>
+.hero{height:100svh;min-height:680px;max-height:1000px;background:var(--ink);color:var(--ivory);display:flex;flex-direction:column;overflow:hidden}
+.hero-top{flex:1;min-height:0;position:relative;overflow:hidden}
+.hero-top .plate{position:absolute;inset:0;background:none} .hero-top .plate.bg{background:linear-gradient(#101113,#2b251d)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:60% 62%;background:#0d0e10}
+@keyframes drift{from{transform:scale(1.03)}to{transform:scale(1.14)}}
+.giant{z-index:1;position:absolute;left:var(--gut);right:0;top:clamp(70px,10vh,100px);text-align:left;font:400 19vw/.86 "Anton","Bebas Neue","Impact","Haettenschweiler","Arial Narrow",sans-serif;letter-spacing:.005em;white-space:nowrap;color:var(--ivory);text-transform:uppercase;animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:translateY(40px);opacity:0}}
+.hero-top::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 58% 80% at 0% 100%,rgba(16,17,19,.92) 0,rgba(16,17,19,.55) 48%,rgba(16,17,19,0) 100%),radial-gradient(ellipse 30% 34% at 100% 100%,rgba(16,17,19,.75) 0,rgba(16,17,19,0) 100%),linear-gradient(180deg,rgba(16,17,19,.55) 0,rgba(16,17,19,.15) 40%,rgba(16,17,19,0) 60%);pointer-events:none}
+.hero-in{position:absolute;z-index:2;left:var(--gut);bottom:clamp(22px,4vh,40px);max-width:min(560px,calc(100% - 2*var(--gut)))}
+.hero h1{font:300 clamp(30px,3.5vw,54px)/1.08 var(--sans);letter-spacing:-.01em;margin-bottom:14px;max-width:13ch}
+.hero p{max-width:36ch;font-size:clamp(15px,1.25vw,18px);font-weight:300;color:rgba(244,239,230,.88)} .hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero .btn{border-radius:8px;text-transform:none;letter-spacing:.02em;font:500 15px/1 var(--sans);padding:15px 20px}
+.hero-tag{position:absolute;z-index:2;right:var(--gut);top:clamp(84px,12vh,120px);font:400 11px/1.9 var(--sans);letter-spacing:.34em;text-transform:uppercase;border-bottom:1px solid var(--ivory);padding-bottom:14px}
+.story{position:absolute;z-index:2;right:var(--gut);bottom:clamp(22px,4vh,40px);display:flex;align-items:center;gap:14px;font:400 14px/1.35 var(--sans)} .story i{width:44px;height:44px;border:1px solid var(--ivory);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;padding-left:3px} .story small{display:block;color:var(--mist);font-size:12px}
+.hero-strip{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);flex:0 0 clamp(170px,27vh,250px)}
+.hero-strip .plan{background:var(--ivory);position:relative;margin:0;overflow:hidden} .hero-strip .plan svg{position:absolute;inset:0;width:100%;height:100%}
+.hs{display:grid;grid-template-rows:1fr auto;padding:clamp(16px,2.6vh,30px) var(--gut) clamp(14px,2.2vh,24px) clamp(20px,3vw,48px);gap:10px;min-width:0}
+.hs-figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center} .hs-figs div{padding:0 clamp(10px,2vw,34px);border-left:1px solid var(--line-d)} .hs-figs div:first-child{padding-left:0;border:0}
+.hs-figs span{display:block;font:400 13px/1 var(--sans);color:var(--mist);margin-bottom:10px} .hs-figs b{display:block;font:400 clamp(26px,3.3vw,50px)/1 "Anton","Bebas Neue","Impact","Arial Narrow",sans-serif;letter-spacing:.02em;white-space:nowrap}
+.hs-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-right:150px} .hs-nav{display:flex;gap:8px;align-items:center} .hs-nav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line-d);background:none;transition:background .3s,color .3s} .hs-nav button:hover{background:var(--ivory);color:var(--ink)}
+.hs-proj{display:flex;align-items:center;gap:14px;text-decoration:none;font:400 14px/1.3 var(--sans);text-align:left} .hs-proj small{display:block;color:var(--mist);font-size:12px} .hs-proj .plate{width:46px;height:46px;border-radius:50%;flex:none;border:1px solid var(--line-d)}
+@media (max-width:860px){.hero{height:auto;max-height:none;min-height:0}.hero-top{flex:none;height:76svh;min-height:520px}.hero-tag{display:none}.story{display:none}.hero-strip{grid-template-columns:1fr;flex:none}.hero-strip .plan{aspect-ratio:16/8}.hs-foot{padding-right:56px}.hs-proj .plate,.hs-foot .tbv{display:none}.hs-figs span{font-size:11px}}
+</style>
+<section class="hero dark" id="top">
+  <div class="hero-top">
+    <video class="hero-img" id="heroVid" autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-label="Concept film: a contemporary villa drawn as a blueprint, then revealed at dusk beside a reflecting pool"><source src="hero-mobile.mp4" type="video/mp4" media="(max-width:860px)"><source src="hero.webm" type="video/webm"><source src="hero.mp4" type="video/mp4"></video>
+    <div class="giant" id="giant" aria-hidden="true">AZ Builders</div>
+    <div class="hero-tag">Real estate<br>developers<br>in Mysore</div>
+    <div class="hero-in">
+      <h1>Spaces that shape the way you live.</h1>
+      <p>Thoughtfully envisioned. Carefully developed. Built around the future of Mysuru.</p>
+      <div class="acts"><a class="btn light" href="#developments">Explore our developments ↗</a><a class="btn ghost" href="#about">Discover AZ Builders</a></div>
+    </div>
+  </div>
+  <div class="hero-strip">
+    <figure class="plan" id="hsPlan" aria-hidden="true"></figure>
+    <div class="hs">
+      <div class="hs-figs"><div><span>Years of experience</span><b>5+</b></div><div><span>Projects delivered</span><b>10+</b></div><div><span>Customers served</span><b>100+</b></div></div>
+      <div class="hs-foot"><div class="hs-nav"><button id="hsPrev" aria-label="Previous development">←</button><button id="hsNext" aria-label="Next development">→</button></div>
+        <a class="hs-proj" id="hsProj" href="#developments"></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 INTRO -->
+<style>
+.intro{padding:clamp(70px,11vw,170px) var(--gut) clamp(70px,10vw,150px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);align-items:start}
+.intro h2{grid-column:1/8;grid-row:2;font-size:clamp(40px,6.2vw,100px);line-height:.98;align-self:center} .intro h2 em{color:var(--gold-deep)}
+.intro .eyebrow{grid-column:1/-1;margin-bottom:10px}
+.slotvid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.intro .tall{grid-column:8/13;grid-row:2/4;aspect-ratio:4/5}
+.intro .copy{grid-column:2/7;grid-row:3;margin-top:clamp(30px,5vw,80px);display:grid;gap:20px;max-width:56ch} .intro .copy p:first-child{font:400 clamp(21px,2vw,28px)/1.35 var(--serif)}
+.intro .copy p{color:var(--stone)} .intro .copy p:first-child{color:var(--ink)}
+.intro .small{grid-column:1/5;grid-row:4;aspect-ratio:3/2;margin-top:clamp(30px,5vw,70px)}
+.intro .note{grid-column:5/9;grid-row:4;align-self:end;font-size:14px;color:var(--stone);border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:860px){.intro h2,.intro .tall,.intro .copy,.intro .small,.intro .note{grid-column:1/-1;grid-row:auto;margin-top:0}}
+</style>
+<section class="intro" id="about">
+  <div class="eyebrow">02 — AZ Builders</div>
+  <h2 class="rev">More than buildings. A <em>better way</em> of living.</h2>
+  <figure class="plate tall rev"><video class="slotvid" autoplay muted loop playsinline preload="metadata" poster="intro-poster.jpg" aria-label="Contemporary villa at dusk with light rippling on a reflecting pool"><source src="intro.mp4" type="video/mp4"></video><figcaption>Concept visual</figcaption></figure>
+  <div class="copy rev">
+    <p>AZ Builders develops property in Mysuru with one question in mind: how will people live here ten years from now?</p>
+    <p>That question shapes where we choose land, how we plan light and air into a home, and how openly we speak with the people who buy from us. We would rather build fewer addresses and stand behind each one.</p>
+    <a class="btn ghost" href="#philosophy" style="justify-self:start;margin-top:8px">Our philosophy <i>→</i></a>
+  </div>
+  <figure class="plate small rev"><img class="slotvid" src="interior.jpg" alt="Warm minimalist living room with a full-height window onto a garden" width="1200" height="800" loading="lazy"><figcaption>Concept visual</figcaption></figure>
+  <p class="note">Brand narrative is draft copy for AZ Builders to approve. No company history is stated until it is supplied.</p>
+</section>
+
+<!-- 03 DEVELOPMENTS -->
+<style>
+.dev{background:var(--paper);padding-bottom:clamp(60px,8vw,120px)}
+.dev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;padding:clamp(50px,7vw,100px) var(--gut) 36px}
+.chips{display:flex;flex-wrap:wrap;gap:8px} .chip{background:none;border:1px solid var(--line);padding:10px 16px;font:400 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;transition:background .25s,color .25s,border-color .25s}
+.chip:hover{border-color:var(--ink)} .chip[aria-pressed="true"]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.dark .chip{border-color:var(--line-d)} .dark .chip:hover{border-color:var(--ivory)} .dark .chip[aria-pressed="true"]{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.explorer{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,64px);padding-inline:var(--gut);align-items:start}
+.rows{border-top:1px solid var(--ink)} .row{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:16px;align-items:center;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .4s,color .3s}
+.row .n{font:400 12px/1.5 var(--sans);letter-spacing:.14em;color:var(--gold-deep)} .row h3{font-size:clamp(26px,3.3vw,50px);line-height:1.02;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.row .meta{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--stone);margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.row .go{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:background .3s,color .3s,transform .4s}
+.row:hover h3,.row:focus-visible h3,.row.on h3{transform:translateX(14px);font-style:italic} .row:hover .go,.row.on .go{background:var(--ink);color:var(--ivory);transform:rotate(-45deg)}
+.row .thumb{display:none}
+.stage{position:sticky;top:96px;aspect-ratio:4/5;max-height:calc(100vh - 130px);width:100%} .stage .plate{position:absolute;inset:0;opacity:0;transform:scale(1.04);transition:opacity .7s,transform 1.2s cubic-bezier(.2,.7,.2,1)} .stage .plate.on{opacity:1;transform:none}
+.none{padding:40px 0;color:var(--stone)}
+@media (max-width:860px){.explorer{grid-template-columns:1fr}.stage{display:none}.row{grid-template-columns:1fr auto}.row .n{grid-column:1/-1}.row .thumb{display:block;grid-column:1/-1;aspect-ratio:16/9}}
+.find{margin:clamp(50px,7vw,100px) var(--gut) 0;border:1px solid var(--ink);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.find>div{padding:clamp(24px,3.4vw,48px)} .find .q{background:var(--ink);color:var(--ivory);position:relative;overflow:hidden;min-height:clamp(340px,40vw,560px)} .find .q>*{position:relative;z-index:2} .find .q img{position:absolute;z-index:0;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .8s,transform 1.6s cubic-bezier(.2,.7,.2,1)} .find .q img.on{opacity:1;transform:none} .find .q::after{content:'';position:absolute;z-index:1;inset:0;background:linear-gradient(180deg,rgba(23,24,26,.94) 0,rgba(23,24,26,.82) 34%,rgba(23,24,26,.25) 62%,rgba(23,24,26,.05) 100%)} .find .q video{position:absolute;z-index:0;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s} .find .q video.on{opacity:1} .find .q.cap::after{background:linear-gradient(180deg,rgba(23,24,26,.94) 0,rgba(23,24,26,.8) 30%,rgba(23,24,26,.1) 52%,rgba(23,24,26,.1) 62%,rgba(23,24,26,.88) 100%)} #findCap{position:absolute;z-index:2;left:clamp(24px,3.4vw,48px);right:clamp(24px,3.4vw,48px);bottom:26px;display:none} .find .q.cap #findCap{display:block} #findCap b{display:block;font:500 clamp(20px,2.2vw,30px)/1.1 var(--sans);letter-spacing:.16em;text-transform:uppercase;animation:capIn .9s cubic-bezier(.2,.7,.2,1) both} #findCap i{display:block;margin-top:8px;font:400 clamp(18px,1.8vw,24px)/1.2 var(--serif);font-style:italic;color:var(--gold-soft);animation:capIn .9s .15s cubic-bezier(.2,.7,.2,1) both} @keyframes capIn{from{clip-path:inset(0 100% 0 0);opacity:.4}to{clip-path:inset(0 0 0 0);opacity:1}} .find .q.cap small{display:none} .find .q small{position:absolute;z-index:2;left:clamp(24px,3.4vw,48px);bottom:18px;font:500 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;background:rgba(23,24,26,.62);padding:6px 8px} .find h3{font-size:clamp(28px,3.2vw,44px);line-height:1.05;margin:16px 0 12px}
+.find .q p{color:rgba(244,239,230,.75);font-weight:300} .find label{display:block;font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin:0 0 12px}
+.find .a+.a{margin-top:26px} .res{margin-top:28px;border-top:1px solid var(--line);padding-top:18px} .res a:not(.btn){display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font:400 22px var(--serif)} .res a:not(.btn) span{font:400 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--stone);align-self:center} .res a:not(.btn):hover{color:var(--gold-deep)}
+@media (max-width:860px){.find{grid-template-columns:1fr}}
+</style>
+<section class="dev" id="developments">
+  <div class="sheet"><span>03 — What we build</span><span>Mysore, Karnataka</span></div>
+  <div class="dev-head">
+    <h2 class="rev">Addresses,<br><em>considered.</em></h2>
+    <div class="chips" id="devChips" role="group" aria-label="Filter developments by type"></div>
+  </div>
+  <div class="explorer"><div class="rows" id="devRows"></div><div class="stage" id="devStage" aria-hidden="true"></div></div>
+  <div class="find" id="discover">
+    <div class="q" id="findPic"><img data-k="home" src="find-home.jpg" alt="Two-storey family home with a garden and covered porch" loading="lazy" class="on"><img data-k="land" src="find-land.jpg" alt="Aerial view of plotted land with tree-lined roads" loading="lazy"><img data-k="rent" src="find-rent.jpg" alt="Landscaped courtyard between apartment blocks" loading="lazy"><img data-k="invest" src="find-invest.jpg" alt="Apartment building at sunset" loading="lazy"><img data-k="business" src="find-business.jpg" alt="Glass-fronted commercial building" loading="lazy"><img data-k="t-residential" src="type-residential.jpg" alt="Tree-lined path beside modern homes in a residential community" loading="lazy"><img data-k="t-villas" src="type-villas.jpg" alt="Stone and timber villa beside a reflecting pool at golden hour" loading="lazy"><img data-k="t-plots" src="type-plots.jpg" alt="Plotted development with roads and saplings below a hill" loading="lazy"><img data-k="t-apartments" src="type-apartments.jpg" alt="Warm apartment living room opening onto a balcony" loading="lazy"><img data-k="t-commercial" src="type-commercial.jpg" alt="Street-level shopfronts with planters and bicycles" loading="lazy"><video id="findVid" muted loop playsinline preload="none" aria-hidden="true"></video><div class="eyebrow">Property finder</div><h3>Not sure where to begin?</h3><p>Answer two questions and we will point you to the developments that fit, whether you want to buy or rent.</p><small>Concept visual</small><div id="findCap" aria-live="polite"></div></div>
+    <div>
+      <div class="a"><label id="l1">I am looking for</label><div class="chips" id="findWhy" role="group" aria-labelledby="l1"></div></div>
+      <div class="a"><label id="l2">Preferred property type</label><div class="chips" id="findType" role="group" aria-labelledby="l2"></div></div>
+      <div class="res" id="findRes" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 PHILOSOPHY -->
+<style>
+.phil{padding:clamp(70px,10vw,150px) 0;overflow:hidden}
+.phil .lead{padding:0 var(--gut) clamp(30px,5vw,70px);display:grid;gap:22px;max-width:900px} .phil .lead p{font-weight:300;color:rgba(244,239,230,.75);max-width:58ch}
+.word{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line-d);padding:0 var(--gut);position:relative}
+.word:last-child{border-bottom:1px solid var(--line-d)}
+.word b{font:400 clamp(64px,16.5vw,270px)/.92 var(--serif);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(244,239,230,.34);white-space:nowrap;display:block;padding:.06em 0 .1em;will-change:transform;transition:color .6s,-webkit-text-stroke-color .6s}
+.word.on b{color:var(--ivory);-webkit-text-stroke-color:transparent} .word.on b::after{content:".";color:var(--gold)}
+.word p{position:absolute;right:var(--gut);bottom:18px;max-width:30ch;font-size:15px;font-weight:300;color:var(--gold-soft);text-align:right;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.word.on p{opacity:1;transform:none} .word i{position:absolute;left:var(--gut);top:14px;font:400 11px var(--sans);letter-spacing:.2em;color:var(--mist);font-style:normal}
+@media (max-width:860px){.word p{position:static;text-align:left;max-width:none;opacity:1;transform:none;padding:0 0 18px;color:var(--mist)}.word.on p{color:var(--gold-soft)}}
+</style>
+<section class="phil dark" id="philosophy">
+  <div class="lead"><div class="eyebrow">04 — Philosophy</div><h2>Five words we build by.</h2><p>Every development starts as a set of commitments before it becomes a set of drawings. These are ours.</p></div>
+  <div id="words">
+    <div class="word on"><i>01</i><b>VISION</b><p>We begin with how a place should feel in twenty years, then work back to the first drawing.</p></div>
+    <div class="word"><i>02</i><b>DESIGN</b><p>Light, air and proportion decide a plan before any decoration does.</p></div>
+    <div class="word"><i>03</i><b>PRECISION</b><p>Details are resolved on paper so they are never improvised on site.</p></div>
+    <div class="word"><i>04</i><b>TRUST</b><p>Clear documents, clear timelines and straight answers at every stage.</p></div>
+    <div class="word"><i>05</i><b>LEGACY</b><p>An address should hold its value, and its dignity, for the family that inherits it.</p></div>
+  </div>
+</section>
+
+<!-- 05 PROCESS -->
+<style>
+.proc{padding-bottom:clamp(60px,9vw,130px)}
+.proc-head{padding:clamp(50px,7vw,100px) var(--gut) 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end} .proc-head p{max-width:40ch;color:var(--stone)}
+.rail{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:0 var(--gut);border-top:1px solid var(--ink);position:relative}
+.rail::before{content:"";position:absolute;top:-2px;left:0;height:3px;background:var(--gold);width:var(--p,11.11%);transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.rail button{background:none;border:0;border-right:1px solid var(--line);padding:16px 10px 18px;text-align:left;display:grid;gap:10px;align-content:start;min-height:104px;transition:background .3s}
+.rail button:last-child{border-right:0} .rail button span{font:400 12px var(--sans);letter-spacing:.16em;color:var(--gold-deep)} .rail button b{font:400 14px/1.25 var(--sans);color:var(--stone)}
+.rail button:hover{background:var(--paper)} .rail button[aria-selected="true"]{background:var(--ink)} .rail button[aria-selected="true"] b{color:var(--ivory)} .rail button[aria-selected="true"] span{color:var(--gold-soft)}
+.proc-body{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,70px);padding:clamp(30px,5vw,70px) var(--gut) 0;align-items:center}
+.proc-body .big{font:400 clamp(90px,14vw,220px)/.8 var(--serif);color:var(--gold);letter-spacing:-.04em} .proc-body h3{font-size:clamp(30px,3.6vw,52px);margin:22px 0 14px;line-height:1.05} .proc-body p{color:var(--stone);max-width:44ch}
+.proc-nav{display:flex;gap:10px;margin-top:28px} .proc-nav button{width:52px;height:52px;border:1px solid var(--ink);background:none;transition:background .3s,color .3s} .proc-nav button:hover{background:var(--ink);color:var(--ivory)}
+.draw{border:1px solid var(--line);background:var(--ink);aspect-ratio:16/10;position:relative;overflow:hidden} .draw video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover} .draw::after{content:'';position:absolute;inset:0;background:rgba(23,24,26,.5)} .draw svg{position:absolute;z-index:2;inset:0;width:100%;height:100%;stroke:#F4EFE6} .draw svg [stroke='#86703F']{stroke:#DCCBA6} .draw g{opacity:.16;transition:opacity .8s} .draw g.on{opacity:1}
+@media (max-width:980px){.rail{grid-template-columns:repeat(9,150px);overflow-x:auto;margin-right:0}.proc-body{grid-template-columns:1fr}}
+</style>
+<section class="proc" id="process">
+  <div class="sheet"><span>05 — Development process</span><span>Proposed stages · to be confirmed with AZ Builders</span></div>
+  <div class="proc-head"><h2 class="rev">From open land<br>to <em>open door.</em></h2><p>Nine stages take a development from a parcel of land to a set of keys. Select a stage to see the drawing take shape.</p></div>
+  <div class="rail" id="rail" role="tablist" aria-label="Development stages"></div>
+  <div class="proc-body">
+    <div><div class="big" id="pNum">01</div><h3 id="pTitle"></h3><p id="pText"></p>
+      <div class="proc-nav"><button id="pPrev" aria-label="Previous stage">←</button><button id="pNext" aria-label="Next stage">→</button></div></div>
+    <div class="draw"><video id="procVid" muted loop playsinline preload="none" poster="process-poster.jpg" aria-label="Film moving through residential, villa, plot, apartment and commercial developments"><source src="process.mp4" type="video/mp4"></video><svg aria-hidden="true" viewBox="0 0 400 250" fill="none" stroke="#17181A" stroke-width="1.2" id="pDraw">
+      <g data-s="1"><path d="M20 205h360"/><path d="M60 198v14M340 198v14" stroke="#86703F" stroke-width="2"/><path d="M20 212l8-7M36 212l8-7M52 212l8-7M348 212l8-7M364 212l8-7" stroke-width=".8"/></g>
+      <g data-s="2"><rect x="60" y="40" width="280" height="165" stroke-dasharray="3 5" stroke="#86703F"/><path d="M130 40v165M200 40v165M270 40v165M60 95h280M60 150h280" stroke-dasharray="1 6" stroke-width=".8"/></g>
+      <g data-s="3"><path d="M100 205V95h130v110M230 205V125h80v80" stroke-dasharray="6 5"/><path d="M88 95h154" stroke-dasharray="6 5"/></g>
+      <g data-s="4"><circle cx="348" cy="46" r="20" stroke="#86703F" stroke-width="1.5"/><path d="M339 46l6 6 12-13" stroke="#86703F" stroke-width="2"/></g>
+      <g data-s="5"><path d="M100 205V95M143 205V95M187 205V95M230 205V95M270 205V125M310 205V125" stroke-width=".8"/><path d="M100 132h130M100 168h130M230 165h80" stroke-width=".8"/></g>
+      <g data-s="6"><path d="M100 205V95h130v110M230 205V125h80v80" stroke-width="2.2"/><path d="M88 95h154M88 132h154M88 168h154M224 125h92M224 165h92" stroke-width="3"/></g>
+      <g data-s="7" stroke="#86703F" stroke-width="1.6"><path d="M250 108l4 4 8-9M250 146l4 4 8-9M322 146l4 4 8-9M322 186l4 4 8-9"/></g>
+      <g data-s="8"><rect x="155" y="174" width="20" height="31" fill="#B89B6A" stroke="none"/><path d="M148 205h34" stroke-width="2.4"/></g>
+      <g data-s="9"><g fill="#DCCBA6" stroke="none"><rect x="108" y="103" width="28" height="22"/><rect x="194" y="103" width="28" height="22"/><rect x="151" y="139" width="28" height="22"/><rect x="108" y="176" width="28" height="22"/><rect x="278" y="133" width="24" height="24"/><rect x="240" y="173" width="24" height="24"/></g><circle cx="52" cy="170" r="20"/><path d="M52 190v15"/><circle cx="352" cy="178" r="14"/><path d="M352 192v13"/></g>
+    </svg></div>
+  </div>
+</section>
+
+<!-- 06 WHY -->
+<style>
+.why{background:var(--paper);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,90px);padding:clamp(60px,9vw,140px) var(--gut)}
+.why .l{position:sticky;top:110px;align-self:start;display:grid;gap:22px} .why .l p{color:var(--stone);max-width:38ch} .why .l .plate{aspect-ratio:3/2;margin-top:12px}
+.why ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.why li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px 20px;padding:clamp(20px,2.6vw,34px) 0;border-bottom:1px solid var(--line)}
+.why li span{font:400 clamp(30px,3.4vw,48px)/1 var(--serif);color:var(--gold);font-style:italic} .why li h3{font-size:clamp(24px,2.6vw,36px);line-height:1.1} .why li p{grid-column:2;color:var(--stone);max-width:52ch}
+@media (max-width:860px){.why{grid-template-columns:1fr}.why .l{position:static}}
+</style>
+<style>
+.why-fx{margin:12px 0 0;aspect-ratio:4/3;position:relative;overflow:hidden;background:var(--ink);color:var(--ivory)}
+.why-fx>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;animation:whyDrift 26s ease-in-out infinite alternate} @keyframes whyDrift{from{transform:scale(1.04)}to{transform:scale(1.2) translate(-3%,2%)}}
+.why-fx::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,20,23,.74),rgba(19,20,23,.62) 55%,rgba(19,20,23,.9))}
+.why-fx svg{position:absolute;z-index:2;inset:0 0 15% 0;width:100%;height:85%;fill:none;stroke:#F4EFE6;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.why-fx .sc{opacity:0;transition:opacity .5s} .why-fx .sc.on{opacity:1} .why-fx .g{stroke:#DCCBA6} .why-fx .fill{fill:#DCCBA6;stroke:none} .why-fx text{fill:#A9A398;stroke:none;font:500 7.5px var(--sans);letter-spacing:1.6px}
+.why-fx .cap{position:absolute;z-index:3;left:18px;right:18px;bottom:14px;display:flex;align-items:baseline;gap:12px} .why-fx .cap i{font:400 26px/1 var(--serif);color:var(--gold-soft)} .why-fx .cap b{font:500 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.why-fx .bars{position:absolute;z-index:3;left:18px;right:18px;bottom:52px;display:grid;grid-template-columns:repeat(6,1fr);gap:6px} .why-fx .bars span{height:2px;background:rgba(244,239,230,.22);overflow:hidden} .why-fx .bars span::after{content:"";display:block;height:100%;background:var(--gold-soft);transform:scaleX(0);transform-origin:left} .why-fx .bars span.done::after{transform:none} .why-fx .bars span.on::after{animation:whyBar 4.4s linear forwards} @keyframes whyBar{to{transform:none}}
+@keyframes whyFade{to{opacity:1}}
+@media (prefers-reduced-motion:no-preference){.why-fx .d{stroke-dasharray:1;stroke-dashoffset:1} .why-fx .sc.on .d{animation:mdraw 1.5s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0s)} .why-fx .f{opacity:0} .why-fx .sc.on .f{animation:whyFade .6s forwards;animation-delay:var(--d,0s)}}
+.why li{transition:padding .4s,background .4s} .why li.on{background:rgba(184,155,106,.1);padding-inline:16px} .why li.on h3{font-style:italic}
+</style>
+<section class="why" id="why">
+  <div class="l"><div class="eyebrow">06 — Why AZ Builders</div><h2 class="rev">What you can <em>hold us to.</em></h2><p>Six commitments that guide every development. We publish evidence for each only once it is documented.</p>
+    <figure class="why-fx" id="whyFx"><img src="intro-poster.jpg" alt="" loading="lazy"><svg viewBox="0 0 400 300" aria-hidden="true"><g class="sc on" data-s="0"><path class="d" pathLength="1" style="--d:0s" d="M90 70H310V230H240V250H170V230H90Z"/><path class="d" pathLength="1" style="--d:0.5s" d="M170 70V150M170 180V230"/><path class="d" pathLength="1" style="--d:0.8s" d="M90 150H140M250 70V130M250 160V230M250 190H310"/><path class="d" pathLength="1" style="--d:1.2s" d="M140 150a30 30 0 0 1 30 30M250 130a30 30 0 0 0 -30 30"/><path class="d g" pathLength="1" style="--d:0.3s" d="M90 50H310"/><path class="d g" pathLength="1" style="--d:0.9s" d="M90 43V57M310 43V57M200 46V54"/><path class="d g" pathLength="1" style="--d:0.5s" d="M65 70V230"/><path class="d g" pathLength="1" style="--d:1.1s" d="M58 70H72M58 230H72"/><text class="f" style="--d:1.4s" x="172" y="44">PLAN</text></g><g class="sc" data-s="1"><circle class="f" style="--d:.2s" cx="200" cy="165" r="38" stroke-opacity=".3" stroke-dasharray="2 5"/><circle class="f" style="--d:.4s" cx="200" cy="165" r="78" stroke-opacity=".22" stroke-dasharray="2 5"/><circle class="f" style="--d:.6s" cx="200" cy="165" r="118" stroke-opacity=".14" stroke-dasharray="2 5"/><path class="d" pathLength="1" style="--d:0.2s" d="M200 165L62 96"/><path class="d" pathLength="1" style="--d:0.35s" d="M200 165L352 84"/><path class="d" pathLength="1" style="--d:0.5s" d="M200 165L336 262"/><path class="d" pathLength="1" style="--d:0.65s" d="M200 165L78 250"/><path class="d g" pathLength="1" style="--d:1.0s" d="M200 165C180 138 180 112 200 112C220 112 220 138 200 165Z"/><circle class="fill f" style="--d:1.5s" cx="200" cy="132" r="5"/><path class="d g" pathLength="1" style="--d:1.3s" d="M104 112h12M110 106v12"/><text class="f" style="--d:1.6s" x="86" y="100">HOSPITAL</text><path class="d g" pathLength="1" style="--d:1.45s" d="M300 100h14v10h-14z"/><text class="f" style="--d:1.75s" x="290" y="92">SCHOOL</text><path class="d g" pathLength="1" style="--d:1.6s" d="M286 238h14l-2 8h-10z"/><text class="f" style="--d:1.9s" x="270" y="262">SHOPPING</text><path class="d g" pathLength="1" style="--d:1.75s" d="M94 236l8 -10l8 10z"/><text class="f" style="--d:2.05s" x="70" y="262">TRANSPORT</text></g><g class="sc" data-s="2"><path class="d" pathLength="1" style="--d:0s" d="M70 250H330"/><path class="d" pathLength="1" style="--d:0.2s" d="M130 250V95M200 250V95M270 250V95"/><path class="d" pathLength="1" style="--d:0.3s" d="M112 250H288"/><path class="d" pathLength="1" style="--d:0.6s" d="M112 198H288"/><path class="d" pathLength="1" style="--d:0.9s" d="M112 146H288"/><path class="d" pathLength="1" style="--d:1.2s" d="M112 95H288"/><path class="d g" pathLength="1" style="--d:0.9s" d="M300 194l5 5l10 -11"/><path class="d g" pathLength="1" style="--d:1.2s" d="M300 142l5 5l10 -11"/><path class="d g" pathLength="1" style="--d:1.5s" d="M300 91l5 5l10 -11"/><text class="f" style="--d:1.7s" x="150" y="80">INSPECTED AT EACH STAGE</text></g><g class="sc" data-s="3"><path class="d" pathLength="1" style="--d:0s" d="M140 60H245L270 85V245H140Z"/><path class="d" pathLength="1" style="--d:0.4s" d="M245 60V85H270"/><path class="d" pathLength="1" style="--d:0.6s" d="M158 112H250"/><path class="d" pathLength="1" style="--d:0.75s" d="M158 134H250"/><path class="d" pathLength="1" style="--d:0.9s" d="M158 156H232"/><path class="d" pathLength="1" style="--d:1.05s" d="M158 178H250"/><path class="d" pathLength="1" style="--d:1.2s" d="M158 200H212"/><circle class="d g" pathLength="1" style="--d:1.4s" cx="238" cy="216" r="17"/><path class="d g" pathLength="1" style="--d:1.8s" d="M230 216l6 6l11 -13"/></g><g class="sc" data-s="4"><path class="d g" pathLength="1" style="--d:0.2s" d="M78 200C132 200 150 118 200 118S268 200 322 200"/><circle class="fill f" style="--d:.2s" cx="78" cy="200" r="5"/><circle class="fill f" style="--d:1.0s" cx="200" cy="118" r="5"/><circle class="fill f" style="--d:1.6s" cx="322" cy="200" r="5"/><path class="d" pathLength="1" style="--d:0.3s" d="M58 150h40v24h-22l-8 8v-8h-10z"/><text class="f" style="--d:.5s" x="56" y="228">ENQUIRY</text><path class="d" pathLength="1" style="--d:1.0s" d="M186 76h28v22h-28zM192 76v-6h16v6"/><text class="f" style="--d:1.2s" x="176" y="146">SITE VISIT</text><path class="d" pathLength="1" style="--d:1.6s" d="M302 172V152L322 136L342 152V172Z"/><path class="d" pathLength="1" style="--d:1.9s" d="M317 172V160h10v12"/><text class="f" style="--d:2.0s" x="298" y="228">HANDOVER</text></g><g class="sc" data-s="5"><path class="d" pathLength="1" style="--d:0s" d="M88 240H330M88 240V70"/><path class="d" pathLength="1" style="--d:0.3s" d="M88 198H330M88 156H330M88 114H330" stroke-opacity=".2"/><path class="d g" pathLength="1" style="--d:0.7s" d="M88 222C150 212 182 186 222 156S292 104 322 90"/><path class="d g" pathLength="1" style="--d:1.9s" d="M310 88L323 89L318 101"/><circle class="fill f" style="--d:1.1s" cx="150" cy="208" r="4"/><circle class="fill f" style="--d:1.4s" cx="222" cy="156" r="4"/><circle class="fill f" style="--d:1.7s" cx="286" cy="110" r="4"/><text class="f" style="--d:2.0s" x="250" y="258">OVER DECADES</text></g></svg><div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="cap"><i id="whyN">i</i><b id="whyT">Thoughtful planning</b></div></figure></div>
+  <ol>
+    <li class="rev"><span>i</span><h3>Thoughtful planning</h3><p>Orientation, ventilation, privacy and movement are planned before a single elevation is drawn.</p></li>
+    <li class="rev"><span>ii</span><h3>Strategic locations</h3><p>We look for land close to the schools, hospitals and roads a family will rely on every week.</p></li>
+    <li class="rev"><span>iii</span><h3>Quality-conscious construction</h3><p>Materials and workmanship are specified in writing and inspected at defined stages.</p></li>
+    <li class="rev"><span>iv</span><h3>Transparent communication</h3><p>Approvals, timelines and payment schedules are shared in plain language, with documents to match.</p></li>
+    <li class="rev"><span>v</span><h3>Customer-centric approach</h3><p>One point of contact from first enquiry to handover, and a team that stays reachable afterwards.</p></li>
+    <li class="rev"><span>vi</span><h3>Long-term property value</h3><p>Decisions on location, planning and build quality are made for how the property performs over decades.</p></li>
+  </ol>
+</section>
+
+<!-- 07 LOCATIONS -->
+<style>
+.loc{padding-bottom:clamp(50px,7vw,100px)}
+.loc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,60px);padding:clamp(40px,6vw,80px) var(--gut) 0;align-items:start}
+.map{border:1px solid var(--line-d);background:#131417;aspect-ratio:600/640;position:relative;overflow:hidden} .map svg{width:100%;height:100%;display:block}
+.map text{font-family:var(--sans)} .map .hud{font-size:9px;letter-spacing:2px;fill:#A9A398}
+.map .road{stroke:#F4EFE6;stroke-opacity:.22;fill:none} .map .flow{stroke:#DCCBA6;stroke-opacity:.8;stroke-width:1.6;stroke-linecap:round;fill:none;stroke-dasharray:3 46;animation:mflow 3.4s linear infinite}
+.map .ring{animation:mring 36s linear infinite} .map .sweep{animation:mspin 11s linear infinite} .map .pulse{transform-box:fill-box;transform-origin:center;animation:mpulse 2.8s ease-out infinite}
+.map .pin{cursor:pointer;animation:mpop .6s cubic-bezier(.2,.7,.2,1) both} .map .pin.off{display:none} .map .pin .core{transition:r .3s}
+.map .pin text{font-size:10.5px;font-weight:500;letter-spacing:.05em;fill:var(--ivory);opacity:.82;transition:opacity .3s,fill .3s;paint-order:stroke;stroke:#131417;stroke-width:4px;stroke-linejoin:round}
+.map .pin.on text,.map .pin:hover text{opacity:1;fill:var(--gold-soft)} .map .pin.on .core{r:7.5}
+.map .link{stroke:#DCCBA6;stroke-width:1.3;fill:none} .map #mapDist{font-size:10px;letter-spacing:1.6px;fill:var(--gold-soft)}
+@keyframes mflow{to{stroke-dashoffset:-49}} @keyframes mring{to{stroke-dashoffset:-180}} @keyframes mspin{to{transform:rotate(360deg)}} @keyframes mpulse{0%{transform:scale(.5);opacity:.9}100%{transform:scale(2.8);opacity:0}} @keyframes mpop{from{opacity:0;transform:translateY(8px)}} @keyframes mdraw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:no-preference){.map .road,.map .link{stroke-dasharray:1;stroke-dashoffset:1} .map.in .road{animation:mdraw 1.9s cubic-bezier(.2,.7,.2,1) forwards} .map .link.go{animation:mdraw .8s cubic-bezier(.2,.7,.2,1) forwards} .map .flow{opacity:0;transition:opacity 1s 1.6s} .map.in .flow{opacity:1}}
+.map-note{position:absolute;left:12px;bottom:10px;font:400 10px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+.loc h2{margin:18px 0 18px} .loc .r>p{color:rgba(244,239,230,.75);font-weight:300;max-width:46ch;margin-bottom:26px}
+.places{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line-d);max-height:330px;overflow:auto}
+.places li button{width:100%;background:none;border:0;border-bottom:1px solid var(--line-d);padding:13px 4px;display:flex;justify-content:space-between;gap:14px;text-align:left;transition:background .25s,padding .25s}
+.places li button:hover,.places li button.on{background:rgba(244,239,230,.06);padding-inline:12px} .places small{font:400 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mist);white-space:nowrap;align-self:center}
+.legend{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:10px}
+@media (max-width:860px){.loc-grid{grid-template-columns:1fr}}
+</style>
+<section class="loc dark" id="locations">
+  <div class="sheet"><span>07 — Location experience</span><span>Schematic · not to scale</span></div>
+  <div class="loc-grid">
+    <div class="map"><svg viewBox="0 0 600 640" id="map" role="img" aria-label="Schematic map of Mysuru with landmarks"></svg><div class="map-note">Landmark positions approximate</div></div>
+    <div class="r"><div class="eyebrow">Mysuru, mapped</div><h2>Close to what <em>matters.</em></h2>
+      <p>Switch layers to explore the hospitals, colleges, shopping, transport links and landmarks that shape daily life in Mysore.</p>
+      <div class="chips" id="mapChips" role="group" aria-label="Map layers"></div>
+      <ul class="places" id="places"></ul></div>
+  </div>
+</section>
+
+<!-- 08 GALLERY -->
+<style>
+.gal{padding:0 0 clamp(60px,8vw,120px)}
+.gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;padding:clamp(50px,7vw,100px) var(--gut) 34px} .gal-head p{max-width:40ch;color:var(--stone)}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1vw,14px);padding:0 var(--gut)} .bcol{display:grid;gap:clamp(8px,1vw,14px);align-content:start;min-width:0}
+.tile{position:relative;overflow:hidden;display:block;background:var(--ink);color:var(--ivory);text-decoration:none;border:0;padding:0;text-align:left;width:100%;font:inherit}
+.ra{aspect-ratio:100/115}.rc{aspect-ratio:100/60}.rb{aspect-ratio:100/100}.rd{aspect-ratio:100/75}.re{aspect-ratio:100/112}.rf{aspect-ratio:100/63}
+.tile video,.tile>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)} a.tile:hover video,button.tile:hover video{transform:scale(1.05)}
+.t-vid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,20,23,.62) 0,rgba(19,20,23,0) 42%)} .t-vid.low::after{background:linear-gradient(0deg,rgba(19,20,23,.78) 0,rgba(19,20,23,0) 50%)}
+.tcap{position:absolute;z-index:3;left:8%;top:7%;right:8%;display:grid;gap:10px;justify-items:start} .tcap.bot{top:auto;bottom:8%}
+.tcap i{font:400 clamp(18px,1.7vw,24px)/1 var(--serif);font-style:normal;color:var(--gold);padding-bottom:10px;border-bottom:1px solid currentColor;min-width:18px}
+.tcap b{font:400 clamp(15px,1.55vw,22px)/1.3 var(--sans);letter-spacing:.2em;text-transform:uppercase;max-width:14ch} .tcap small{font:400 clamp(10px,.85vw,12px)/1.6 var(--sans);letter-spacing:.28em;text-transform:uppercase;opacity:.82;max-width:26ch}
+.t-sketch,.t-detail{background:var(--ivory);color:var(--ink);border:1px solid var(--line)} .t-sketch>img{object-position:60% 100%;top:36%;height:64%;mix-blend-mode:multiply} .t-sketch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--ivory) 34%,rgba(244,239,230,0) 52%);z-index:2}
+.tile svg{position:absolute;z-index:2;fill:none} .t-sketch svg{left:0;bottom:0;width:100%;height:64%;stroke:var(--gold-deep);stroke-width:1}
+.t-wire{background:#1c1d20} .t-wire>img{object-position:70% 60%;opacity:.9} .t-wire .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(244,239,230,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(244,239,230,.06) 1px,transparent 1px);background-size:34px 34px;z-index:1}
+.t-wire::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(28,29,32,.95) 0,rgba(28,29,32,.6) 34%,rgba(28,29,32,0) 60%)} .t-wire svg{right:2%;top:0;width:52%;height:62%;stroke:#DCCBA6;stroke-width:1.2;z-index:2}
+.t-wire .jib{transform-origin:118px 26px;animation:craneSwing 9s ease-in-out infinite alternate} .t-wire .lamp{fill:#e0715a;stroke:none;animation:craneLamp 1.6s steps(2) infinite}
+@keyframes craneSwing{from{transform:rotate(-3deg)}to{transform:rotate(3.5deg)}} @keyframes craneLamp{50%{opacity:.15}}
+.t-detail .ph{position:absolute;inset:0 0 0 46%;clip-path:polygon(34% 0,100% 0,100% 100%,0 100%);overflow:hidden} .t-detail .ph img{width:100%;height:100%;max-width:none;object-fit:cover;animation:whyDrift 22s ease-in-out infinite alternate}
+.t-detail svg{right:4%;bottom:7%;width:24%;height:40%;stroke:var(--ivory);stroke-width:1.2;z-index:3} .t-detail .tcap{right:auto;max-width:52%}
+.playbtn{position:absolute;z-index:3;left:50%;top:54%;width:clamp(54px,5.4vw,78px);aspect-ratio:1;margin:calc(clamp(54px,5.4vw,78px)/-2) 0 0 calc(clamp(54px,5.4vw,78px)/-2);border:1.5px solid var(--ivory);border-radius:50%;display:grid;place-items:center;font-size:18px;padding-left:4px;background:rgba(19,20,23,.3);transition:background .3s,color .3s,transform .4s} button.tile:hover .playbtn{background:var(--ivory);color:var(--ink);transform:scale(1.08)}
+.playbtn::before{content:"";position:absolute;inset:-9px;border:1px solid rgba(244,239,230,.5);border-radius:50%;animation:mpulse 2.6s ease-out infinite}
+@media (prefers-reduced-motion:no-preference){
+ .t-sketch .cover{position:absolute;z-index:1;top:36%;bottom:0;left:0;width:118%;background:linear-gradient(90deg,rgba(244,239,230,0) 0,var(--ivory) 14%);animation:skWipe 11s cubic-bezier(.4,0,.2,1) infinite}
+ .t-wire .cover{position:absolute;z-index:1;left:0;right:0;top:-18%;bottom:0;background:linear-gradient(0deg,rgba(28,29,32,0) 0,#1c1d20 14%);animation:wireRise 12s cubic-bezier(.4,0,.2,1) infinite}
+ .tile .d.dash{stroke-dasharray:3 5;stroke-dashoffset:0;animation:none;opacity:.5} .tile .d:not(.dash){stroke-dasharray:1;stroke-dashoffset:1;animation:loopDraw 11s cubic-bezier(.4,0,.2,1) infinite} .t-detail .d{animation-duration:9s}}
+@keyframes skWipe{0%{transform:translateX(-14%);opacity:1}42%,88%{transform:translateX(100%);opacity:1}88.1%{transform:translateX(-14%);opacity:0}100%{transform:translateX(-14%);opacity:1}}
+@keyframes wireRise{0%{transform:translateY(14%);opacity:1}46%,88%{transform:translateY(-100%);opacity:1}88.1%{transform:translateY(14%);opacity:0}100%{transform:translateY(14%);opacity:1}}
+@keyframes loopDraw{0%,30%{stroke-dashoffset:1}55%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(15,16,18,.96);color:var(--ivory);display:grid;grid-template-rows:auto 1fr;padding:20px var(--gut) 40px} .lb video{align-self:center;justify-self:center;width:min(100%,1280px);max-height:78vh;background:#000}
+.lb header{display:flex;justify-content:space-between;align-items:center;gap:16px;font:400 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:10px 0} .lb button{background:none;border:1px solid var(--line-d);color:var(--ivory);padding:12px 18px;letter-spacing:inherit;text-transform:inherit;font:inherit} .lb button:hover{background:var(--ivory);color:var(--ink)}
+@media (max-width:860px){.bento{grid-template-columns:1fr}.ra,.re{aspect-ratio:100/105}.rc,.rf{aspect-ratio:100/66}}
+</style>
+<section class="gal" id="gallery">
+  <div class="sheet"><span>08 — Gallery</span><span>Concept visuals</span></div>
+  <div class="gal-head"><h2 class="rev">Seen from<br><em>every angle.</em></h2><p>From the first sketch to the finished address, a look at how our developments take shape.</p></div>
+  <div class="bento">
+    <div class="bcol">
+      <a class="tile t-vid low ra" href="#development-04"><video muted loop playsinline preload="none" poster="cat-residential-poster.jpg" data-lazy="cat-residential" aria-hidden="true"></video><div class="tcap bot"><i>01</i><b>Residential projects</b><small>Planned communities for better living</small></div></a>
+      <div class="tile t-wire rc"><div class="grid"></div><img src="gal-wire.jpg" alt="Line drawing of an apartment block under construction" loading="lazy"><div class="cover"></div>
+        <svg viewBox="0 0 220 150" aria-hidden="true"><path d="M118 150V20M112 150V20M112 30l6 10l-6 10l6 10l-6 10l6 10l-6 10l6 10l-6 10l6 10l-6 10l6 10l-6 10"/><g class="jib"><path d="M70 26H214M118 8V26M118 8L210 26M118 8L76 26M70 26v8h12v-8M196 26V58"/><path d="M130 26l8 -15M146 26l8 -12M162 26l8 -9M178 26l8 -6" stroke-width=".7"/><rect x="190" y="58" width="12" height="9"/></g><circle class="lamp" cx="118" cy="6" r="2.2"/></svg><div class="tcap "><i>03</i><b>Construction progress</b><small>Building with precision</small></div></div>
+    </div>
+    <div class="bcol">
+      <div class="tile t-sketch rb"><img src="gal-sketch.jpg" alt="Pencil sketch of a two-storey villa among trees" loading="lazy"><div class="cover"></div>
+        <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path class="d" pathLength="1" d="M30 284H372"/><path class="d" pathLength="1" d="M30 278V290M372 278V290M201 280V288"/><path class="d" pathLength="1" d="M386 40V268"/><path class="d" pathLength="1" d="M380 40H392M380 268H392M382 154H390"/><path class="d dash" pathLength="1" d="M60 268V30M340 268V30"/></svg><div class="tcap "><i>02</i><b>Architectural blueprint</b><small>Designing spaces that last</small></div></div>
+      <button class="tile t-vid rd" id="galFilm" aria-label="Play the concept film"><video muted loop playsinline preload="none" poster="cat-villas-poster.jpg" data-lazy="cat-villas" aria-hidden="true"></video><span class="playbtn" aria-hidden="true">▶</span><div class="tcap "><i>04</i><b>Video walkthrough</b><small>A closer look at the experience</small></div></button>
+    </div>
+    <div class="bcol">
+      <a class="tile t-vid re" href="#development-02"><video muted loop playsinline preload="none" poster="cat-apartments-poster.jpg" data-lazy="cat-apartments" aria-hidden="true"></video><div class="tcap "><i>05</i><b>Completed development</b><small>Delivered spaces. Lasting value.</small></div></a>
+      <div class="tile t-detail rf"><div class="ph"><img src="gal-detail.jpg" alt="Close view of a timber screen and stone wall under a deep roof" loading="lazy"></div>
+        <svg viewBox="0 0 160 120" aria-hidden="true"><path class="d" pathLength="1" d="M20 104H150"/><path class="d" pathLength="1" d="M40 104V34H118V46H60V104"/><path class="d" pathLength="1" d="M118 34H146V40H118"/><path class="d" pathLength="1" d="M66 46V104M74 46V104M82 46V104M90 46V104"/><path class="d" pathLength="1" d="M20 20V104M14 34H26M14 104H26"/><path class="d" pathLength="1" d="M40 16H118M40 10V22M118 10V22"/></svg><div class="tcap "><i>06</i><b>Architectural details</b><small>Materials. Finishes. Craftsmanship.</small></div></div>
+    </div>
+  </div>
+</section>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Concept film">
+  <header><span>AZ Builders · concept film</span><button id="lbClose">Close</button></header>
+  <video id="lbVid" controls playsinline preload="none" poster="process-poster.jpg"></video>
+</div>
+
+<!-- 09 FIGURES -->
+<style>
+.fig{background:var(--paper);padding:clamp(60px,9vw,130px) var(--gut)}
+.fig-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end;margin-bottom:clamp(30px,5vw,60px)} .fig-top p{max-width:42ch;color:var(--stone)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.figs div{padding:26px clamp(12px,2vw,28px) 10px 0;border-right:1px solid var(--line);display:grid;gap:14px;align-content:start} .figs div+div{padding-left:clamp(12px,2vw,28px)} .figs div:last-child{border:0}
+.figs b{font:400 clamp(72px,11vw,180px)/.85 var(--serif);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px var(--ink);font-variant-numeric:tabular-nums}
+.figs.three{grid-template-columns:repeat(3,minmax(0,1fr))} .figs.three b{color:var(--ink);-webkit-text-stroke:0;font-size:clamp(72px,12vw,200px)} .figs b .plus{display:inline-block;position:relative;width:.4em;height:.4em;margin-left:.07em;vertical-align:.2em} .figs b .plus::before,.figs b .plus::after{content:"";position:absolute;background:var(--gold-deep)} .figs b .plus::before{left:0;right:0;top:50%;height:max(4px,.05em);transform:translateY(-50%)} .figs b .plus::after{top:0;bottom:0;left:50%;width:max(4px,.05em);transform:translateX(-50%)} .figs b span{font:inherit;letter-spacing:inherit;text-transform:none} .figs>div>span{font:500 12px var(--sans);letter-spacing:.18em;text-transform:uppercase}
+@media (max-width:860px){.figs.three{grid-template-columns:1fr}.figs.three div{border-right:0;padding-left:0!important;border-top:1px solid var(--line)}.figs.three div:first-child{border-top:0}}
+.figs span.x{font:500 12px var(--sans);letter-spacing:.18em;text-transform:uppercase} .figs em{font:400 14px var(--sans);font-style:normal;color:var(--stone)}
+@media (max-width:860px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border-right:0}.figs div:nth-child(n+3){border-top:1px solid var(--line)}.figs div:nth-child(3){padding-left:0}}
+</style>
+<section class="fig" id="figures">
+  <div class="fig-top"><div><div class="eyebrow" style="margin-bottom:20px">09 — In numbers</div><h2 class="rev">Experience you can <em>count on.</em></h2></div><p>Years of building in Mysore, and the families and businesses who chose AZ Builders along the way.</p></div>
+  <div class="figs three">
+    <div><b><span data-count="5">5</span><i class="plus" role="img" aria-label="plus"></i></b><span>Years of experience</span></div>
+    <div><b><span data-count="10">10</span><i class="plus" role="img" aria-label="plus"></i></b><span>Projects delivered</span></div>
+    <div><b><span data-count="100">100</span><i class="plus" role="img" aria-label="plus"></i></b><span>Customers served</span></div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<style>
+.founder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,110px);padding:clamp(70px,10vw,150px) var(--gut);align-items:center}
+.portrait{margin:0;aspect-ratio:4/5;background:var(--ink);color:var(--ivory);position:relative;display:grid;place-items:center;overflow:hidden}
+.portrait::before{content:"";position:absolute;z-index:2;inset:14px;border:1px solid rgba(244,239,230,.35);pointer-events:none}
+.portrait b{font:400 clamp(110px,17vw,250px)/1 var(--serif);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px var(--gold)}
+.portrait figcaption{position:absolute;left:28px;bottom:26px;font:500 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.founder blockquote{margin:26px 0 0;font:400 clamp(28px,3.7vw,58px)/1.12 var(--serif);font-style:italic;letter-spacing:-.01em;text-wrap:balance;position:relative}
+.founder blockquote::before{content:"\201C";position:absolute;left:-.42em;top:-.08em;color:var(--gold)}
+.sign{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:clamp(28px,4vw,52px);padding-top:22px;border-top:1px solid var(--ink)}
+.sign strong{font:500 clamp(16px,1.5vw,20px)/1 var(--sans);letter-spacing:.3em} .sign span{font:400 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--stone)}
+@media (max-width:860px){.founder{grid-template-columns:1fr}.portrait{max-width:420px}.founder blockquote::before{position:static}}
+</style>
+<section class="founder" id="founder">
+  <figure class="portrait rev"><img src="founder.jpg" alt="Syed Zubair, founder of AZ Builders, seated by a window" width="900" height="1125" loading="lazy"></figure>
+  <div>
+    <div class="eyebrow">From the founder</div>
+    <blockquote class="rev">A home is the largest decision most families ever make. Our work is to deserve that trust, from the first drawing to the day we hand over the keys.”</blockquote>
+    <div class="sign"><strong>SYED ZUBAIR</strong><span>Founder, AZ Builders</span></div>
+  </div>
+</section>
+
+<!-- 10 CTA + ENQUIRY -->
+<style>
+.cta-band{min-height:78vh;display:grid;place-items:center;text-align:center;padding:clamp(90px,12vw,170px) var(--gut);overflow:hidden}
+.cta-band .plate{position:absolute;inset:0;opacity:.5;background:var(--ink)} .cta-band::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(23,24,26,.35),rgba(23,24,26,.92) 75%)}
+.cta-band>div{position:relative;z-index:2;display:grid;gap:30px;justify-items:center} .cta-band h2{font-size:clamp(42px,8vw,128px);line-height:.96;max-width:13ch} .cta-band h2 em{color:var(--gold-soft)} .cta-band .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.enq{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,90px);padding:clamp(60px,9vw,130px) var(--gut)}
+.enq h2{font-size:clamp(34px,4.6vw,68px);margin:18px 0 12px} .enq .sub{color:var(--stone);max-width:46ch;margin-bottom:34px}
+form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px} form.f .full{grid-column:1/-1}
+.f label{display:grid;gap:8px;font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--stone)} .f label i{font-style:normal;text-transform:none;letter-spacing:0;font-weight:400;color:var(--mist)}
+.f input,.f select,.f textarea{font:400 17px var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);padding:10px 0;border-radius:0;width:100%;letter-spacing:0;text-transform:none} .f textarea{resize:vertical;min-height:84px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--gold-deep);box-shadow:0 1px 0 var(--gold-deep)} .f .err{color:#9a3b2e;font:400 13px var(--sans);letter-spacing:0;text-transform:none;min-height:1em}
+.f .fend{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between} .f .fend small{color:var(--stone);max-width:38ch;font-size:13px;line-height:1.45}
+.ok{border:1px solid var(--ink);padding:clamp(24px,4vw,48px);display:grid;gap:16px;justify-items:start} .ok h3{font-size:clamp(30px,3.4vw,46px)} .ok p{color:var(--stone);max-width:50ch} .ok .mark{width:54px;height:54px;border:1px solid var(--gold-deep);border-radius:50%;display:grid;place-items:center;color:var(--gold-deep);font-size:22px}
+.ok .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.contact{display:grid;gap:0;align-content:start;border-top:1px solid var(--ink)} .contact div{padding:20px 0;border-bottom:1px solid var(--line);display:grid;gap:6px} .contact dt{font:500 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--stone)} .contact dd{margin:0;font:400 clamp(20px,2vw,26px)/1.3 var(--serif)} .contact a{text-decoration-thickness:1px;text-underline-offset:5px}
+@media (max-width:860px){.enq{grid-template-columns:1fr}form.f{grid-template-columns:1fr}}
+</style>
+<section class="cta-band dark">
+  <figure class="plate" data-plate="88,dusk,wide" aria-hidden="true"></figure>
+  <div><div class="eyebrow">10 — Begin</div><h2>Your next chapter starts with the <em>right address.</em></h2>
+    <div class="acts"><a class="btn" href="#developments">Explore developments <i>→</i></a><a class="btn ghost" href="#enquire">Talk to our team</a></div></div>
+</section>
+<section class="enq" id="enquire">
+  <div><div class="eyebrow">Enquire</div><h2>Tell us what you are looking for.</h2><p class="sub">Share a few details and our team will call you back. No obligation, and no sales calls beyond your enquiry.</p><div id="formHome"></div></div>
+  <dl class="contact" id="contactBlock"></dl>
+</section>
+</main>
+
+<!-- PROJECT DETAIL VIEW -->
+<style>
+.pd-hero{height:86svh;min-height:520px;max-height:860px;background:var(--ink);color:var(--ivory);display:flex;align-items:flex-end;position:relative;overflow:hidden}
+.pd-hero .plate{position:absolute;inset:0} .pd-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,24,26,.5),rgba(23,24,26,0) 35%,rgba(23,24,26,.88))}
+.pd-hero>div{position:relative;z-index:2;padding:0 var(--gut) clamp(28px,5vh,56px);width:100%} .pd-hero h1{font-size:clamp(46px,9vw,140px);line-height:.94;margin:18px 0 0}
+.back{font:500 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;display:inline-flex;gap:10px;margin-bottom:26px}
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line)} .facts div{padding:22px var(--gut) 22px 0;border-right:1px solid var(--line);display:grid;gap:8px} .facts div:first-child{padding-left:var(--gut)} .facts div+div{padding-left:22px} .facts div:last-child{border:0}
+.facts dt{font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--stone)} .facts dd{margin:0;font:400 20px/1.25 var(--serif)}
+.facts2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2.8fr);border-bottom:1px solid var(--line)} .facts2>div{padding:26px 26px;border-right:1px solid var(--line);display:grid;gap:8px;align-content:start} .facts2>div:first-child{padding-left:var(--gut)} .facts2>div:last-child{border:0;padding-right:var(--gut);background:var(--paper)} .facts2 dt{font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--stone)} .facts2 dd{margin:0;font:400 20px/1.25 var(--serif)} .facts2 .how dd{font-size:clamp(20px,2vw,27px);max-width:38ch} .facts2 .how p{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+@media (max-width:860px){.facts2{grid-template-columns:1fr 1fr}.facts2>div{padding:18px var(--gut)!important;border-bottom:1px solid var(--line)}.facts2 .how{grid-column:1/-1;border-bottom:0}}
+.pd-body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,90px);padding:clamp(50px,7vw,100px) var(--gut)}
+.pd-body h2{font-size:clamp(30px,3.8vw,54px);margin-bottom:18px} .pd-body section+section{margin-top:clamp(40px,6vw,80px)} .pd-body p{color:var(--stone);max-width:60ch}
+.amen{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)} .amen li{padding:15px 0;border-bottom:1px solid var(--line);color:var(--stone)} .amen li:nth-child(odd){padding-right:20px}
+.pd-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px} .pd-gal .plate{aspect-ratio:4/3} .pd-gal .plate:first-child{grid-column:1/-1;aspect-ratio:16/8}
+.pd-side{position:sticky;top:96px;align-self:start;border:1px solid var(--ink);padding:clamp(20px,2.6vw,34px)} .pd-side h3{font-size:30px;margin-bottom:6px} .pd-side>p{margin-bottom:24px;font-size:15px} .pd-side form.f{grid-template-columns:1fr}
+.pd-next{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:clamp(30px,5vw,60px) var(--gut);text-decoration:none;border-top:1px solid var(--line-d)} .pd-next b{font:400 clamp(34px,6vw,90px)/1 var(--serif)} .pd-next:hover b{font-style:italic;color:var(--gold-soft)}
+@media (max-width:860px){.facts{grid-template-columns:1fr 1fr}.facts div{padding:16px var(--gut)!important;border-right:0;border-bottom:1px solid var(--line)}.pd-body{grid-template-columns:1fr}.pd-side{position:static}.amen{grid-template-columns:1fr}}
+.vf{padding:130px var(--gut) 90px} .vf h1{font-size:clamp(40px,6vw,88px);margin:18px 0 16px} .vf>p{color:var(--stone);max-width:64ch;margin-bottom:36px}
+.vt{overflow-x:auto} .vt table{border-collapse:collapse;width:100%;min-width:680px;font-size:15px} .vt th{text-align:left;font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--stone);padding:12px 14px 12px 0;border-bottom:1px solid var(--ink)} .vt td{padding:14px 14px 14px 0;border-bottom:1px solid var(--line);vertical-align:top} .vt td:first-child{font:400 19px var(--serif);width:26%}
+</style>
+<main id="view-project" class="view" hidden></main>
+<main id="view-verify" class="view" hidden>
+  <div class="vf"><a class="back" href="#top">← Back to site</a><div class="eyebrow">Internal · not for publication</div><h1>Content verification checklist</h1>
+  <p>Every item below is shown on the site as a marked placeholder. Nothing goes live until AZ Builders supplies it and, for legal and regulatory items, the supporting document.</p>
+  <div class="vt"><table><thead><tr><th>Item</th><th>What we need</th><th>Where it appears</th><th>Status</th></tr></thead><tbody id="vBody"></tbody></table></div></div>
+</main>
+
+<!-- 11 FOOTER -->
+<style>
+.foot{padding:clamp(50px,7vw,100px) var(--gut) 26px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:clamp(24px,4vw,60px);padding-bottom:clamp(40px,6vw,80px)}
+.foot p{font-weight:300;color:rgba(244,239,230,.72);max-width:36ch} .foot h4{font:500 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 18px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:10px} .foot ul a{text-decoration:none;color:rgba(244,239,230,.86)} .foot ul a:hover{color:var(--gold-soft)} .foot li{color:rgba(244,239,230,.86)}
+.mark svg{width:clamp(150px,30vw,460px);aspect-ratio:842/576;height:auto}.mark{align-items:flex-end!important;border-top:1px solid var(--line-d);padding-top:clamp(24px,4vw,50px);display:flex;justify-content:space-between;align-items:baseline} .mark small{font:500 clamp(10px,1.3vw,16px) var(--sans);letter-spacing:.4em;color:var(--gold-soft)}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:var(--mist);padding-top:26px} .legal a{color:inherit;text-underline-offset:4px}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}.foot-grid>div:first-child{grid-column:1/-1}}
+</style>
+<footer class="foot dark">
+  <div class="foot-grid">
+    <div><a class="brand" href="#top" style="margin-bottom:20px"><svg role="img" aria-label="AZ Builders logo"><use href="#azMark"/></svg><span><b>AZ BUILDERS</b><small>REAL ESTATE DEVELOPERS</small></span></a><p style="margin-top:18px">Real estate development in Mysuru, Karnataka. Beyond architecture, into better living.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#founder">Founder</a></li><li><a href="#developments">Developments</a></li><li><a href="#philosophy">Philosophy</a></li><li><a href="#process">Process</a></li><li><a href="#locations">Locations</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+    <div><h4>Developments</h4><ul id="footDev"></ul></div>
+    <div><h4>Contact</h4><ul id="footContact"></ul></div>
+  </div>
+  <div class="mark"><svg role="img" aria-label="AZ Builders"><use href="#azMark"/></svg><small>REAL ESTATE DEVELOPERS · MYSURU</small></div>
+  <div class="legal"><span>© 2026 AZ Builders. All rights reserved.</span><span>Mysuru, Karnataka, India</span></div>
+</footer>
+
+<script>
+/* ---------- Content (kept apart from presentation; add a development by adding one object) ---------- */
+/* Set the real details here and switch placeholder to false: phone, WhatsApp and email then appear across the site. */
+const SITE={phoneDisplay:'+91 00000 00000',phoneHref:'+910000000000',whatsapp:'910000000000',email:'hello@example.com',placeholder:true};
+if(SITE.placeholder)document.documentElement.classList.add('nocontact');
+const TYPES=[['all','All'],['residential','Residential Projects'],['villas','Villas'],['plots','Residential Plots'],['apartments','Apartments'],['commercial','Commercial']];
+const PROJECTS=[
+ {id:'development-01',n:'01',name:'Villas in Mysore',cat:'villas',type:'Villas',fit:['home','invest'],seed:11,kind:'dusk'},
+ {id:'development-02',n:'02',name:'Apartments in Mysore',cat:'apartments',type:'Apartments',fit:['home','invest'],seed:23,kind:'day'},
+ {id:'development-03',n:'03',name:'Residential Plots in Mysore',cat:'plots',type:'Residential Plots',fit:['land','invest'],seed:37,kind:'plan'},
+ {id:'development-04',n:'04',name:'Residential Projects in Mysore',cat:'residential',type:'Residential Project',fit:['home','invest'],seed:41,kind:'dusk'},
+ {id:'development-05',n:'05',name:'Commercial Spaces in Mysore',cat:'commercial',type:'Commercial Development',fit:['business','invest'],seed:59,kind:'day'}
+].map(p=>Object.assign({location:'Mysore, Karnataka',status:'On request',config:'Shared on enquiry',
+ amenities:[]},p,{tag:({'01': 'A more personal kind of living.', '02': 'Designed around modern living.', '03': 'Your land. Your vision. Your future.', '04': 'Thoughtfully planned communities.', '05': 'Spaces for ambition and growth.'})[p.n],desc:({'01': 'Independent homes planned around privacy, light and garden space, for families who want a house that is entirely their own.', '02': 'Well-planned apartments with considered layouts, natural ventilation and shared spaces that make everyday life easier.', '03': 'Clearly marked residential plots with planned roads and services, ready for you to build on in your own time.', '04': 'Residential communities planned as a whole, with homes, open space and shared amenities designed to work together.', '05': 'Commercial property for shops, offices and growing businesses, in locations chosen for access and visibility.'})[p.n],img:'project-'+p.n+'.jpg',imgAlt:({'01':'Two-storey contemporary villa with stone and timber cladding in a tropical garden','02':'Mid-rise apartment complex with glass balconies at golden hour','03':'Aerial view of a plotted development with tree-lined roads and open plots','04':'Landscaped courtyard between residential blocks at golden hour','05':'Glass-fronted commercial building with landscaped forecourt'})[p.n],plan:p.n==='04'?'project-01-site.jpg':''}));
+const STAGES=[
+ ['Land Identification','We study a parcel for access, surroundings, title clarity and how the neighbourhood is likely to grow.'],
+ ['Feasibility and Planning','Surveys, soil studies and financial planning establish what the land can responsibly carry.'],
+ ['Architectural Concept','Massing, orientation and the character of the development are set out in concept drawings.'],
+ ['Approvals and Compliance','Plans are submitted to the relevant authorities and the project is registered as the law requires.'],
+ ['Engineering and Design','Structural, services and landscape design are detailed and coordinated into working drawings.'],
+ ['Construction','Work proceeds to a published schedule, with progress shared with buyers at set intervals.'],
+ ['Quality Inspection','Each stage is checked against the specification before the next one begins.'],
+ ['Handover','Homes are handed over with documents, walkthroughs and a clear snag-resolution window.'],
+ ['Customer Support','A named team remains available for questions and assistance after you move in.']];
+const PLACES=[
+ {k:'landmarks',n:'Mysore Palace',la:12.3052,lo:76.6552},{k:'landmarks',n:'Chamundi Hill',la:12.2724,lo:76.6707},{k:'landmarks',n:'Kukkarahalli Lake',la:12.3085,lo:76.633},{k:'landmarks',n:'Infosys Mysuru campus',la:12.357,lo:76.598},
+ {k:'connect',n:'Mysuru Junction railway station',la:12.3163,lo:76.6452},{k:'connect',n:'Mysuru Airport, Mandakalli',la:12.23,lo:76.6558},{k:'connect',n:'Suburban bus stand',la:12.3075,lo:76.659},{k:'connect',n:'Bengaluru–Mysuru Expressway',la:12.352,lo:76.688},
+ {k:'health',n:'JSS Hospital',la:12.2965,lo:76.6545},{k:'health',n:'Apollo BGS Hospitals',la:12.2935,lo:76.6335},{k:'health',n:'K.R. Hospital',la:12.3125,lo:76.65},{k:'health',n:'Manipal Hospital',la:12.348,lo:76.66},
+ {k:'edu',n:'University of Mysore, Manasagangotri',la:12.314,lo:76.622,side:'r'},{k:'edu',n:'JSS Science and Technology University',la:12.3165,lo:76.6135,side:'l'},
+ {k:'shop',n:'Devaraja Market',la:12.3105,lo:76.652},{k:'shop',n:'Mall of Mysore',la:12.2975,lo:76.6645},];
+const LAYERS=[['health','Healthcare','#C98B7A'],['edu','Education','#8FA9B8'],['shop','Shopping','#B7A8C9'],['connect','Connectivity','#9DB59A'],['landmarks','Landmarks','#F4EFE6']];
+const GALLERY=[['photo','Photography','dusk',2],['aerial','Aerial footage','plan',1],['interior','Interiors','interior',1],['video','Video walkthrough','dusk',2],['progress','Construction progress','site',1],['photo','Photography','day',1],['completed','Completed developments','dusk',2],['interior','Interiors','interior',1],['aerial','Aerial footage','plan',2],['progress','Construction progress','site',1],['video','Video walkthrough','day',2],['completed','Completed developments','day',1]];
+const GCATS=[['all','All'],['photo','Photography'],['video','Walkthroughs'],['aerial','Aerial'],['progress','Construction'],['interior','Interiors'],['completed','Completed']];
+const VERIFY=[
+ ['Company identity','Registered name, original vector logo file (current mark is redrawn from a mockup photo), brand colours','Navigation, footer, metadata'],
+ ['Property types offered','Which of the five categories AZ Builders actually sells','Filters, property finder, forms'],
+ ['Rental homes','Which houses are offered for rent, their localities, sizes, rents and terms','Property finder, enquiry form'],
+ ['Project names','Final names and spellings for each development','Developments, map, footer'],
+ ['Project addresses','Survey number or address and map coordinates','Project pages, map, distances'],
+ ['Project status','Upcoming, under construction, ready or completed','Developments, project pages'],
+ ['Configurations and sizes','Unit types, plot dimensions, areas','Project pages'],
+ ['Prices','Whether to show prices, and the approved figures','Project pages (hidden by default)'],
+ ['RERA registration','K-RERA number and certificate for each project','Project pages, footer'],
+ ['Approvals','Plan sanction and other statutory approvals, with documents','Project pages'],
+ ['Completion dates','Dates as stated in the RERA registration','Project pages'],
+ ['Amenities','Confirmed amenity list per project','Project pages'],
+ ['Founder section','Exact designation (quote approved, portrait supplied)','Founder section'],
+ ['Company history','Founding year, founders, milestones','About, statistics'],
+ ['Statistics','Supplied: 5+ years, 10+ projects, 100+ customers. Keep a record backing each figure','In numbers section'],
+ ['Development process','Confirm or correct the nine stages','Process section'],
+ ['Photography and film','Owned or licensed project footage and images. The hero film is a concept piece built from a low-resolution mockup image and must be replaced with real project footage','Hero, gallery, project pages'],
+ ['Testimonials, awards, certifications','Only with written consent or proof','Not shown until supplied'],
+ ['Contact details','Phone, WhatsApp number, email, office address, Maps link, social profiles','Enquiry, footer, WhatsApp button'],
+ ['Landmark distances','Road distances from each verified site','Map, project pages'],
+ ['Privacy Policy and Terms','Legal text approved by AZ Builders','Footer, forms'],
+ ['Site copy','Approval of all draft headlines and paragraphs','Every section']];
+
+/* ---------- Helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function rng(seed){let s=(seed*9301+49297)%233280;return()=>(s=(s*9301+49297)%233280)/233280}
+const waLink=t=>'https://wa.me/'+SITE.whatsapp+'?text='+encodeURIComponent(t);
+
+/* ---------- Architectural plates: line drawings that hold the place of photography ---------- */
+function plate(seed,kind,wide,layer){
+  const r=rng(seed),W=wide?1600:800,H=wide?900:640,g=H*.74;let o='';
+  const I='#F4EFE6',K='#17181A',G='#B89B6A',S='#DCCBA6';
+  if(kind==='dusk'){
+    o+=`<defs><linearGradient id="s${seed}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1012"/><stop offset=".62" stop-color="#2a2520"/><stop offset=".76" stop-color="#5a4a35"/><stop offset=".77" stop-color="#141517"/><stop offset="1" stop-color="#0d0e0f"/></linearGradient></defs>`;if(layer!=='fg')o+=`<rect width="${W}" height="${H}" fill="url(#s${seed})"/>`;else o+=`<rect y="${g}" width="${W}" height="${H-g}" fill="#121315"/>`;
+    if(layer!=='fg')o+=`<path d="M0 ${g} Q ${W*.2} ${g-H*.2} ${W*.42} ${g-H*.09} T ${W*.8} ${g-H*.16} T ${W} ${g-H*.05} V${g}Z" fill="#1a1a1c"/>`;
+    if(layer==='bg')return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${o}</svg>`;
+    let x=W*.08;const n=wide?6:4;
+    for(let i=0;i<n;i++){const w=W*(.1+r()*.1),fl=2+Math.floor(r()*(wide?5:4)),fh=H*.068,h=fl*fh,y=g-h;
+      o+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#1b1c1f" stroke="${S}" stroke-opacity=".3"/>`;
+      for(let f=0;f<fl;f++){const fy=y+f*fh;o+=`<rect x="${x-10}" y="${fy-3}" width="${w+20}" height="5" fill="#2a2b2e"/>`;
+        const cw=w/Math.max(3,Math.round(w/34));for(let cx=x+4;cx<x+w-6;cx+=cw){if(r()<.62){const a=(.3+r()*.65).toFixed(2);o+=`<rect x="${cx}" y="${fy+9}" width="${cw-6}" height="${fh-18}" fill="${S}" opacity="${a}"/><rect x="${cx}" y="${2*g-fy-fh+9}" width="${cw-6}" height="${fh-18}" fill="${S}" opacity="${(a*.13).toFixed(2)}"/>`}}}
+      x+=w+W*(.01+r()*.05)}
+    for(let i=0;i<(wide?9:5);i++){const tx=r()*W,tr=H*(.03+r()*.045);o+=`<circle cx="${tx}" cy="${g-tr*.8}" r="${tr}" fill="#0f1011"/><rect x="${tx-1.5}" y="${g-tr*.4}" width="3" height="${tr*.4}" fill="#0f1011"/>`}
+    o+=`<rect x="0" y="${g}" width="${W}" height="1.5" fill="${G}" opacity=".7"/>`;
+  }else if(kind==='floor'){
+    o+=`<rect width="${W}" height="${H}" fill="${I}"/>`;const x0=W*.2,y0=H*.16,w=W*.6,h=H*.66,ax=x0+w*(.3+r()*.15),bx=x0+w*(.62+r()*.12),ay=y0+h*(.4+r()*.2),by=y0+h*(.3+r()*.15);
+    o+=`<g fill="none" stroke="${K}"><path d="M${x0} ${y0}H${x0+w}V${y0+h}H${bx}V${y0+h+H*.07}H${ax}V${y0+h}H${x0}Z" stroke-width="5"/><path d="M${ax} ${y0}V${ay}M${ax} ${ay+50}V${y0+h}M${x0} ${ay}H${ax-50}M${bx} ${y0}V${by}M${bx} ${by+50}V${y0+h}M${bx} ${by+90}H${x0+w}M${ax} ${ay+110}H${bx-50}" stroke-width="2.5"/><path d="M${ax-50} ${ay}a50 50 0 0 1 50 50M${bx} ${by}a50 50 0 0 0 -50 50" stroke-width=".8"/>`;
+    for(let i=0;i<5;i++){const fx=x0+18+r()*(w-90),fy=y0+18+r()*(h-80);o+=`<rect x="${fx}" y="${fy}" width="${26+r()*40}" height="${18+r()*26}" stroke-width=".8"/>`}
+    [[x0-W*.07,y0+h*.2],[x0-W*.05,y0+h*.8],[x0+w+W*.06,y0+h*.3],[x0+w+W*.08,y0+h*.75],[x0+w*.3,y0-H*.06]].forEach(([cx,cy])=>{const rr=H*(.035+r()*.03);o+=`<circle cx="${cx}" cy="${cy}" r="${rr}" stroke-width=".7"/><path d="M${cx-rr} ${cy}H${cx+rr}M${cx} ${cy-rr}V${cy+rr}M${cx-rr*.7} ${cy-rr*.7}L${cx+rr*.7} ${cy+rr*.7}M${cx+rr*.7} ${cy-rr*.7}L${cx-rr*.7} ${cy+rr*.7}" stroke-width=".4"/>`});
+    o+=`<path d="M${x0} ${y0-22}H${x0+w}M${x0} ${y0-30}v16M${x0+w} ${y0-30}v16" stroke="#86703F" stroke-width="1"/></g>`;
+  }else if(kind==='day'){
+    o+=`<rect width="${W}" height="${H}" fill="#E3DBCB"/><circle cx="${W*(.7+r()*.15)}" cy="${H*.24}" r="${H*.09}" fill="${I}"/>`;
+    let x=W*.1;for(let i=0;i<3;i++){const w=W*(.16+r()*.14),fl=2+Math.floor(r()*3),fh=H*.1,h=fl*fh,y=g-h;
+      o+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${I}" stroke="${K}" stroke-width="1.6"/>`;
+      for(let f=0;f<fl;f++){const fy=y+f*fh;o+=`<path d="M${x-16} ${fy}H${x+w+16}" stroke="${K}" stroke-width="3"/>`;const c=3+Math.floor(r()*2),cw=w/c;
+        for(let j=0;j<c;j++){const fill=r()<.3?G:(r()<.5?'#CFC6B4':'none');o+=`<rect x="${x+j*cw+7}" y="${fy+12}" width="${cw-14}" height="${fh-22}" fill="${fill}" fill-opacity=".75" stroke="${K}" stroke-width=".9"/>`}}
+      for(let hx=x+6;hx<x+w*.3;hx+=7)o+=`<path d="M${hx} ${y+4}V${g-2}" stroke="${K}" stroke-width=".4" opacity=".5"/>`;
+      x+=w-W*.02+r()*W*.03}
+    for(let i=0;i<4;i++){const tx=W*(.04+r()*.92),tr=H*(.05+r()*.05);o+=`<circle cx="${tx}" cy="${g-tr*1.3}" r="${tr}" fill="none" stroke="${K}" stroke-width="1"/><path d="M${tx} ${g-tr*.3}V${g}" stroke="${K}"/>`}
+    o+=`<path d="M0 ${g}H${W}" stroke="${K}" stroke-width="2"/><path d="M${W*.1} ${g+34}H${W*.9}M${W*.1} ${g+26}v16M${W*.9} ${g+26}v16M${W*.5} ${g+28}v12" stroke="#86703F" stroke-width="1"/>`;
+  }else if(kind==='plan'){
+    o+=`<rect width="${W}" height="${H}" fill="#1c1d20"/>`;const cols=5+Math.floor(r()*2),rows=4,px=W*.1,py=H*.12,cw=W*.8/cols,rh=H*.76/rows;
+    for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){const lit=r()<.2;o+=`<rect x="${px+i*cw+(i%2?10:22)}" y="${py+j*rh+(j%2?8:20)}" width="${cw-32}" height="${rh-28}" fill="${lit?G:'none'}" fill-opacity=".55" stroke="${S}" stroke-opacity=".55"/>`;
+      if(r()<.6)o+=`<circle cx="${px+i*cw+cw*.82}" cy="${py+j*rh+rh*.84}" r="${6+r()*7}" fill="#2f3a2e" stroke="#5a6b55" stroke-width=".6"/>`}
+    for(let j=1;j<rows;j+=2)o+=`<path d="M${px} ${py+j*rh+4}H${px+W*.8}" stroke="${I}" stroke-opacity=".16" stroke-width="16"/>`;
+    o+=`<path d="M${px+cw*2+6} ${py}V${py+H*.76}" stroke="${I}" stroke-opacity=".16" stroke-width="16"/><rect x="${px-14}" y="${py-14}" width="${W*.8+28}" height="${H*.76+28}" fill="none" stroke="${G}" stroke-dasharray="4 7"/>`;
+    o+=`<g transform="translate(${W-56} 52)" stroke="${S}" fill="none"><circle r="18"/><path d="M0 14V-14M-6 -5L0 -14L6 -5"/></g>`;
+  }else if(kind==='interior'){
+    o+=`<rect width="${W}" height="${H}" fill="#E9E2D3"/>`;const bx=W*.28,by=H*.2,bw=W*.44,bh=H*.46;
+    o+=`<path d="M0 0L${bx} ${by}M${W} 0L${bx+bw} ${by}M0 ${H}L${bx} ${by+bh}M${W} ${H}L${bx+bw} ${by+bh}" stroke="${K}" stroke-width="1"/><rect x="${bx}" y="${by}" width="${bw}" height="${bh}" fill="${I}" stroke="${K}" stroke-width="1.4"/>`;
+    const c=4;for(let i=0;i<c;i++)o+=`<rect x="${bx+14+i*(bw-28)/c}" y="${by+16}" width="${(bw-28)/c-8}" height="${bh-32}" fill="${i===Math.floor(r()*c)?S:'#D8E0DD'}" stroke="${K}" stroke-width=".8"/>`;
+    for(let i=1;i<7;i++){const t=i/7;o+=`<path d="M${bx*(1-t)} ${by+bh+(H-by-bh)*t}H${W-bx*(1-t)}" stroke="${K}" stroke-width=".4" opacity=".45"/>`}
+    o+=`<rect x="${W*.12}" y="${H*.72}" width="${W*.34}" height="${H*.1}" fill="${K}"/><rect x="${W*.12}" y="${H*.66}" width="${W*.05}" height="${H*.16}" fill="${K}"/><path d="M${W*.7} 0V${H*.3}" stroke="${K}"/><circle cx="${W*.7}" cy="${H*.33}" r="${H*.035}" fill="${G}"/><rect x="${W*.62}" y="${H*.78}" width="${W*.16}" height="6" fill="${K}"/><path d="M${W*.65} ${H*.79}V${H*.9}M${W*.75} ${H*.79}V${H*.9}" stroke="${K}" stroke-width="2"/>`;
+  }else{
+    o+=`<rect width="${W}" height="${H}" fill="#D9D1C1"/>`;const x=W*.14,w=W*.5,fl=5,fh=H*.1,y=g-fl*fh;
+    for(let f=0;f<=fl;f++)o+=`<path d="M${x-12} ${y+f*fh}H${x+w+12}" stroke="${K}" stroke-width="${f?3:1.4}"/>`;
+    for(let cx=x;cx<=x+w+1;cx+=w/6)o+=`<path d="M${cx} ${y-fh*.5}V${g}" stroke="${K}" stroke-width="1.6"/>`;
+    for(let f=2;f<fl;f++)for(let j=0;j<6;j++)if(r()<.7)o+=`<path d="M${x+j*w/6} ${y+f*fh}l${w/6} ${fh}M${x+(j+1)*w/6} ${y+f*fh}l${-w/6} ${fh}" stroke="#86703F" stroke-width=".7"/>`;
+    const tx=W*.78;o+=`<path d="M${tx} ${g}V${H*.1}M${tx-W*.34} ${H*.14}H${tx+W*.1}M${tx} ${H*.1}L${tx-W*.3} ${H*.14}M${tx} ${H*.1}L${tx+W*.09} ${H*.14}M${tx-W*.2} ${H*.14}V${H*.34}" stroke="${K}" stroke-width="1.8" fill="none"/><rect x="${tx-W*.2-12}" y="${H*.34}" width="24" height="16" fill="${G}"/><path d="M0 ${g}H${W}" stroke="${K}" stroke-width="2"/>`;
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${o}</svg>`;
+}
+function fillPlates(root=document){$$('[data-plate]',root).forEach(el=>{if(el.dataset.done)return;const[a,k,w,l]=el.dataset.plate.split(',');el.insertAdjacentHTML('afterbegin',plate(+a,k,w==='wide',l));el.dataset.done=1})}
+function chips(el,items,active,cb){el.innerHTML=items.map(([v,l])=>`<button class="chip" data-v="${v}" aria-pressed="${v===active}">${l}</button>`).join('');
+  el.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;$$('.chip',el).forEach(c=>c.setAttribute('aria-pressed',c===b));cb(b.dataset.v)}}
+
+/* ---------- Developments explorer ---------- */
+function renderDev(cat){
+  const list=PROJECTS.filter(p=>cat==='all'||p.cat===cat);
+  $('#devRows').innerHTML=list.length?list.map((p,i)=>`<a class="row${i?'':' on'}" href="#${p.id}" data-id="${p.id}"><span class="n">${p.n}</span>
+    <div><h3>${esc(p.name)}</h3><div class="meta"><span>${esc(p.tag)}</span></div></div><span class="go" aria-hidden="true">→</span>
+    <figure class="plate thumb" ${p.img?'':`data-plate="${p.seed},${p.kind}"`}>${p.img?`<img class="slotvid" src="${p.img}" alt="" loading="lazy">`:''}</figure></a>`).join(''):'<p class="none">No developments in this category yet. Talk to our team about what is coming.</p>';
+  $('#devStage').innerHTML=list.map((p,i)=>`<figure class="plate${i?'':' on'}" data-id="${p.id}" ${p.img?'':`data-plate="${p.seed},${p.kind}"`}>${p.img?`<img class="slotvid" src="${p.img}" alt="${esc(p.imgAlt)}">`:''}<figcaption>${esc(p.name)} · ${p.img?'concept visual':'image slot'}</figcaption></figure>`).join('');
+  fillPlates($('#developments'));
+  $$('#devRows .row').forEach(r=>{const act=()=>{$$('#devRows .row').forEach(x=>x.classList.toggle('on',x===r));$$('#devStage .plate').forEach(x=>x.classList.toggle('on',x.dataset.id===r.dataset.id))};r.onmouseenter=act;r.onfocus=act});
+}
+let fWhy='home',fType='all';
+const CATFILM={residential:['Residential Projects','Thoughtfully planned communities.'],villas:['Villas','A more personal kind of living.'],plots:['Residential Plots','Your land. Your vision. Your future.'],apartments:['Apartments','Designed around modern living.'],commercial:['Commercial Property','Spaces for ambition and growth.']};
+function renderFind(){
+  const fk=fType!=='all'?'t-'+fType:fWhy;$$('#findPic img').forEach(i=>i.classList.toggle('on',i.dataset.k===fk));
+  const vid=$('#findVid'),cap=CATFILM[fType],still=matchMedia('(prefers-reduced-motion:reduce)').matches;$('#findPic').classList.toggle('cap',!!cap);
+  if(cap){$('#findCap').innerHTML=`<b>${cap[0]}</b><i>${cap[1]}</i>`;
+    if(!still&&vid.dataset.k!==fType){vid.classList.remove('on');vid.dataset.k=fType;vid.poster='cat-'+fType+'-poster.jpg';vid.src='cat-'+fType+(innerWidth<=860?'-mobile':'')+'.mp4';vid.oncanplay=()=>vid.classList.add('on');const pl=vid.play();if(pl&&pl.catch)pl.catch(()=>{})}
+    else if(!still){vid.classList.add('on');const pl=vid.play();if(pl&&pl.catch)pl.catch(()=>{})}}
+  else{vid.classList.remove('on');vid.pause()}
+  if(fWhy==='rent'){$('#findRes').innerHTML=`<label>Rental homes</label><p style="color:var(--stone);max-width:48ch">AZ Builders also offers houses for rent. Tell us the area, size and monthly budget you have in mind and our team will share what is available.</p><a class="btn ghost" href="#enquire" data-rent style="margin-top:22px">Ask about rentals <i>→</i></a>`;return}
+  const list=PROJECTS.filter(p=>p.fit.includes(fWhy)&&(fType==='all'||p.cat===fType));
+  $('#findRes').innerHTML=(list.length?`<label>${list.length} matching development${list.length>1?'s':''}</label>`+list.map(p=>`<a href="#${p.id}">${esc(p.name)}<span>${p.type} →</span></a>`).join('')
+    :'<label>No direct match yet</label><p style="color:var(--stone)">Tell us what you need and we will let you know when a suitable development opens.</p>')+`<a class="btn ghost" href="#enquire" style="margin-top:22px">Talk to our team <i>→</i></a>`;
+}
+
+/* ---------- Process ---------- */
+let stage=0;
+function setStage(i){stage=(i+STAGES.length)%STAGES.length;$$('#rail button').forEach((b,j)=>{b.setAttribute('aria-selected',j===stage);b.tabIndex=j===stage?0:-1});
+  $('#rail').style.setProperty('--p',((stage+1)/STAGES.length*100)+'%');$('#pNum').textContent=String(stage+1).padStart(2,'0');$('#pTitle').textContent=STAGES[stage][0];$('#pText').textContent=STAGES[stage][1];
+  $$('#pDraw g[data-s]').forEach(g=>g.classList.toggle('on',+g.dataset.s<=stage+1&&!(g.dataset.s==='3'&&stage>=5)&&!(g.dataset.s==='2'&&stage>=5)))}
+
+/* ---------- Map ---------- */
+const mx=lo=>(lo-76.57)/.13*600, my=la=>(12.375-la)/.16*640;let layer='landmarks';
+function renderMap(){
+  const c={x:mx(76.648),y:my(12.305)},col=Object.fromEntries(LAYERS.map(l=>[l[0],l[2]])),R=[[600,60],[0,250],[40,40],[330,640],[600,520],[0,520]];
+  let o=`<defs><radialGradient id="mglow" cx="${c.x}" cy="${c.y}" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3a3225" stop-opacity=".9"/><stop offset=".5" stop-color="#211f1c" stop-opacity=".5"/><stop offset="1" stop-color="#131417" stop-opacity="0"/></radialGradient>
+   <radialGradient id="mfade" cx="${c.x}" cy="${c.y}" r="250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+   <pattern id="mst" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(24 ${c.x} ${c.y})"><path d="M0 .5H24M.5 0V24" stroke="#F4EFE6" stroke-opacity=".16" stroke-width=".6"/></pattern>
+   <pattern id="mgr" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M0 .5H60M.5 0V60" stroke="#F4EFE6" stroke-opacity=".045"/></pattern><mask id="mmask"><rect width="600" height="640" fill="url(#mfade)"/></mask></defs>
+   <rect width="600" height="640" fill="url(#mgr)"/><rect width="600" height="640" fill="url(#mglow)"/><rect width="600" height="640" fill="url(#mst)" mask="url(#mmask)"/>`;
+  const h={x:mx(76.6707),y:my(12.2724)};
+  o+=`<g fill="none" stroke="#7d9a72" transform="rotate(-24 ${h.x} ${h.y})"><ellipse cx="${h.x}" cy="${h.y}" rx="40" ry="29" stroke-opacity=".3"/><ellipse cx="${h.x}" cy="${h.y}" rx="28" ry="20" stroke-opacity=".42"/><ellipse cx="${h.x}" cy="${h.y}" rx="16" ry="11" stroke-opacity=".55" fill="#243024" fill-opacity=".7"/></g>
+   <g fill="#1d3644" stroke="#5b8aa3" stroke-opacity=".6" stroke-width=".8"><ellipse cx="${mx(76.633)}" cy="${my(12.3085)}" rx="12" ry="8"/><ellipse cx="${mx(76.674)}" cy="${my(12.302)}" rx="8" ry="6"/><ellipse cx="${mx(76.612)}" cy="${my(12.27)}" rx="10" ry="7"/></g>
+   <g fill="none" stroke="#F4EFE6"><ellipse class="ring" cx="${c.x}" cy="${c.y}" rx="232" ry="212" stroke-opacity=".34" stroke-dasharray="2 7"/><ellipse cx="${c.x}" cy="${c.y}" rx="118" ry="108" stroke-opacity=".13"/></g>`;
+  R.forEach(([x,y],i)=>o+=`<path class="road" pathLength="1" style="animation-delay:${i*.12}s" d="M${c.x} ${c.y}L${x} ${y}"/><path class="flow" style="animation-delay:${-i*.55}s" d="M${c.x} ${c.y}L${x} ${y}"/>`);
+  let w='';for(let k=0;k<6;k++){const a0=-k*9*Math.PI/180,a1=-(k+1)*9*Math.PI/180,r=330;w+=`<path d="M${c.x} ${c.y}L${c.x+r*Math.cos(a0)} ${c.y+r*Math.sin(a0)}A${r} ${r} 0 0 0 ${c.x+r*Math.cos(a1)} ${c.y+r*Math.sin(a1)}Z" fill="#DCCBA6" fill-opacity="${.075-k*.012}"/>`}
+  o+=`<g class="sweep" style="transform-origin:${c.x}px ${c.y}px">${w}<path d="M${c.x} ${c.y}h330" stroke="#DCCBA6" stroke-opacity=".4"/></g>
+   <circle class="pulse" cx="${c.x}" cy="${c.y}" r="16" fill="none" stroke="#DCCBA6" stroke-opacity=".6"/><path d="M${c.x} ${c.y-5}l5 5l-5 5l-5 -5z" fill="#DCCBA6"/>
+   <g class="hud"><text x="586" y="52" text-anchor="end">TO BENGALURU ↗</text><text x="12" y="244">← HUNSUR</text><text x="318" y="626" text-anchor="end">NANJANGUD ↓</text><text x="20" y="64">↖ KRS</text><text x="${c.x+150}" y="${c.y-150}" transform="rotate(42 ${c.x+150} ${c.y-150})">OUTER RING ROAD</text>
+    <text x="16" y="26" fill="#DCCBA6">12.2958° N · 76.6394° E</text><text id="mapDist" x="16" y="42"></text>
+    <g transform="translate(566 600)" stroke="#A9A398" fill="none"><circle r="15" stroke-opacity=".5"/><path d="M0 9V-9M-5 -3L0 -10L5 -3" stroke="#DCCBA6"/></g><text x="562.5" y="575" stroke="none">N</text>
+    <g stroke="#A9A398" fill="none"><path d="M440 606h85.4M440 601v10M525.4 601v10M482.7 603v6"/></g><text x="482.7" y="596" text-anchor="middle">2 KM</text></g>
+   <path id="mapLink" class="link" pathLength="1" d=""/>`;
+  PLACES.forEach((p,i)=>{const x=mx(p.lo),y=my(p.la),left=p.side?p.side==='l':x>430;o+=`<g class="pin" data-i="${i}" data-k="${p.k}" tabindex="0" role="button" aria-label="${esc(p.n)}">
+    <circle class="pulse" style="animation-delay:${-(i%5)*.55}s" cx="${x}" cy="${y}" r="7" fill="none" stroke="${col[p.k]}"/><circle cx="${x}" cy="${y}" r="10" fill="none" stroke="${col[p.k]}" stroke-opacity=".4"/><circle class="core" cx="${x}" cy="${y}" r="5" fill="${col[p.k]}"/>
+    <text x="${left?x-15:x+15}" y="${y+3.5}" text-anchor="${left?'end':'start'}">${esc(p.n)}</text></g>`});
+  $('#map').innerHTML=o;setLayer(layer);
+}
+let tourI=-1,tourHold=0;
+function setLayer(k){layer=k;let n=0;$$('#map .pin').forEach(p=>{const off=p.dataset.k!==k;p.classList.toggle('off',off);if(!off){p.style.animationDelay=(n++*.09)+'s'}});
+  const lab={health:'Hospital',edu:'Education',shop:'Shopping',connect:'Connectivity',landmarks:'Landmark'}[k],col=LAYERS.find(l=>l[0]===k)[2];
+  $('#places').innerHTML=PLACES.map((p,i)=>p.k===k?`<li><button data-i="${i}"><span><span class="legend" style="background:${col}"></span>${esc(p.n)}</span><small>${lab}</small></button></li>`:'').join('');
+  tourI=-1;focusPin(-1)}
+function focusPin(i){$$('#map .pin').forEach(p=>p.classList.toggle('on',p.dataset.i==i));$$('#places button').forEach(b=>b.classList.toggle('on',b.dataset.i==i));
+  const L=$('#mapLink'),D=$('#mapDist'),p=PLACES[i],o=PLACES[0];if(!L)return;L.classList.remove('go');
+  if(!p||p===o){L.setAttribute('d','');D.textContent=p?'MYSORE PALACE · CITY CENTRE':'';return}
+  L.setAttribute('d',`M${mx(o.lo)} ${my(o.la)}L${mx(p.lo)} ${my(p.la)}`);void L.getBoundingClientRect();L.classList.add('go');
+  const r=Math.PI/180,dla=(p.la-o.la)*r,dlo=(p.lo-o.lo)*r,a=Math.sin(dla/2)**2+Math.cos(o.la*r)*Math.cos(p.la*r)*Math.sin(dlo/2)**2,km=12742*Math.asin(Math.sqrt(a));
+  D.textContent='≈ '+km.toFixed(1)+' KM FROM MYSORE PALACE · STRAIGHT LINE'}
+function mapTour(){if(Date.now()<tourHold||!$('.map').classList.contains('in'))return;const ids=PLACES.map((p,i)=>p.k===layer?i:-1).filter(i=>i>=0);tourI=(tourI+1)%ids.length;focusPin(ids[tourI])}
+
+/* ---------- Why: six commitments, one drawing each ---------- */
+let whyI=0,whyHold=0;
+function whyScene(i){whyI=i;const li=$$('.why ol li');$$('#whyFx .sc').forEach((g,j)=>g.classList.toggle('on',j===i));li.forEach((l,j)=>l.classList.toggle('on',j===i));
+  $$('#whyFx .bars span').forEach((b,j)=>{b.classList.remove('on');b.classList.toggle('done',j<i);if(j===i){void b.offsetWidth;b.classList.add('on')}});
+  $('#whyN').textContent=li[i].querySelector('span').textContent;$('#whyT').textContent=li[i].querySelector('h3').textContent}
+
+/* ---------- Gallery: lazy tile videos and the film viewer ---------- */
+function lazyVideos(){const still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still||!('IntersectionObserver'in window))return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.lazy+(innerWidth<=860?'-mobile':'')+'.mp4';const r=v.play();if(r&&r.catch)r.catch(()=>{})}else v.pause()}),{threshold:.15});
+  $$('video[data-lazy]').forEach(v=>io.observe(v))}
+function film(open){const v=$('#lbVid');$('#lb').hidden=!open;if(open){if(!v.src)v.src='process.mp4';const r=v.play();if(r&&r.catch)r.catch(()=>{});$('#lbClose').focus()}else v.pause()}
+
+/* ---------- Enquiry form (reused on home and project pages) ---------- */
+function formHTML(id,project){
+  const opt=(v,sel)=>`<option${v===sel?' selected':''}>${esc(v)}</option>`;
+  return `<form class="f" id="${id}" novalidate>
+   <label>Name<input id="${id}-name" name="name" autocomplete="name" required><span class="err" data-for="name"></span></label>
+   <label>Phone number<input id="${id}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" required><span class="err" data-for="phone"></span></label>
+   <label>Email <i>(optional)</i><input id="${id}-email" name="email" type="email" autocomplete="email"><span class="err" data-for="email"></span></label>
+   <label>Interested in<select id="${id}-project" name="project">${opt('Not sure yet',project)}${PROJECTS.map(p=>opt(p.name,project)).join('')}</select></label>
+   <label class="full">Property type<select id="${id}-type" name="type">${['Any',...TYPES.slice(1).map(t=>t[1]),'Rental home'].map(t=>opt(t,project?(PROJECTS.find(p=>p.name===project)||{}).typeLabel:'Any')).join('')}</select></label>
+   <label class="full">Additional requirements <i>(optional)</i><textarea id="${id}-msg" name="msg" rows="3"></textarea></label>
+   <div class="fend full"><button class="btn" type="submit">Request a call back <i>→</i></button><small>We use these details only to respond to your enquiry.</small></div></form>`;
+}
+function bindForm(host,id,project){
+  host.innerHTML=formHTML(id,project);const f=$('#'+id,host);
+  f.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));let ok=true;const err=(k,m)=>{$(`[data-for="${k}"]`,f).textContent=m;if(m&&ok){ok=false;f.elements[k].focus()}};
+    err('name',d.name.trim().length<2?'Please enter your name.':'');
+    err('phone',/^(\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}$/.test(d.phone.trim())?'':'Enter a 10-digit Indian mobile number, for example 98765 43210.');
+    err('email',!d.email||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)?'':'That email address looks incomplete.');
+    if(!ok)return;
+    const msg=`Hello AZ Builders, I am ${d.name.trim()}. I would like to enquire about ${d.project==='Not sure yet'?'your developments':d.project} (${d.type}).${d.msg?' '+d.msg.trim():''} Please call me on ${d.phone.trim()}.`;
+    host.innerHTML=`<div class="ok" role="status"><div class="mark">✓</div><h3>Thank you, ${esc(d.name.trim().split(' ')[0])}.</h3>
+      <p>${SITE.placeholder?'Our online enquiry desk is being connected, so this message has not reached the team yet. Please try again shortly.':'Your enquiry is on its way to the AZ Builders team. We will call you back shortly.'}</p>
+      <div class="acts"><a class="btn wa-only" target="_blank" rel="noopener" href="${waLink(msg)}">Continue on WhatsApp <i>→</i></a><button class="btn ghost" type="button" data-again>Send another enquiry</button></div></div>`;
+    $('[data-again]',host).onclick=()=>bindForm(host,id,project)});
+}
+
+/* ---------- Project detail ---------- */
+function renderProject(p){
+  const i=PROJECTS.indexOf(p),nx=PROJECTS[(i+1)%PROJECTS.length],v=$('#view-project');
+  v.innerHTML=`<section class="pd-hero dark"><figure class="plate"><img class="slotvid" src="${p.img}" alt="${esc(p.imgAlt)}"></figure><div><a class="back" href="#developments">← All developments</a><div class="eyebrow">${p.n} — ${esc(p.tag)}</div><h1>${esc(p.name)}</h1></div></section>
+   <div class="facts2"><div><dt>Location</dt><dd>${esc(p.location)}</dd></div><div><dt>Property type</dt><dd>${p.type}</dd></div>
+     <div class="how"><dt>How to get the details</dt><dd>Drop us a message or fill in the form. Our team will contact you and share availability, sizes, plans, RERA and approval information.</dd>
+       <p><button class="btn" type="button" data-toform>Fill in the form <i>→</i></button><a class="btn ghost wa-only" target="_blank" rel="noopener" href="${waLink('Hello AZ Builders, please share details and approvals for '+p.name+'.')}">Message on WhatsApp</a></p></div></div>
+   <div class="pd-body"><div>
+     <section><div class="eyebrow" style="margin-bottom:18px">Overview</div><h2>${esc(p.tag)}</h2><p>${esc(p.desc)}</p></section>
+     <section><div class="pd-gal"><figure class="plate"><img class="slotvid" src="${p.img}" alt="${esc(p.imgAlt)}" loading="lazy"><figcaption>Concept visual</figcaption></figure><figure class="plate" data-plate="${p.seed+5},interior"><figcaption>Interior</figcaption></figure><figure class="plate" ${p.plan?'':`data-plate="${p.seed+8},plan"`}>${p.plan?`<img class="slotvid" src="${p.plan}" alt="Aerial site layout with residential blocks around a clubhouse, pool and gardens" loading="lazy">`:''}<figcaption>Site plan</figcaption></figure><figure class="plate" data-plate="${p.seed+9},site"><figcaption>Progress</figcaption></figure></div></section>
+     
+     <section><div class="eyebrow" style="margin-bottom:18px">Location</div><h2>Across Mysore.</h2><p>Tell us the part of the city you prefer and our team will share what is currently available there, with addresses, plans and documents.</p><a class="btn ghost" href="#locations" style="margin-top:22px">View the city map <i>→</i></a></section>
+   </div>
+   <aside class="pd-side"><h3>Enquire about ${esc(p.name)}</h3><p style="color:var(--stone)">Fill in this form or message us. Our team will contact you and share availability, plans, RERA and approval details.</p><div id="formProject"></div>
+     <p class="wa-only" style="margin-top:22px;font-size:15px">Prefer to talk? <a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a> · <a target="_blank" rel="noopener" href="${waLink('Hello AZ Builders, I would like to know more about '+p.name+'.')}">WhatsApp</a></p></aside></div>
+   <a class="pd-next dark" href="#${nx.id}"><span class="eyebrow">Next</span><b>${esc(nx.name)} →</b></a>`;
+  fillPlates(v);bindForm($('#formProject'),'fp',p.name);
+  $('[data-toform]',v).onclick=()=>{$('#formProject').scrollIntoView({behavior:'smooth',block:'center'});const n=$('#fp-name');if(n)n.focus({preventScroll:true})};
+}
+
+/* ---------- Routing: one hash name per view or section ---------- */
+const views={home:$('#view-home'),project:$('#view-project'),verify:$('#view-verify')};let cur='home';
+function show(name,after){if(cur===name){after&&after();return}const from=views[cur];from.classList.add('out');
+  setTimeout(()=>{from.hidden=true;from.classList.remove('out');const to=views[name];to.hidden=false;to.classList.add('out');cur=name;window.scrollTo(0,0);requestAnimationFrame(()=>{to.classList.remove('out');after&&after();onScroll()})},cur===name?0:260)}
+function route(){const h=location.hash.slice(1),p=PROJECTS.find(x=>x.id===h);closeMenu();
+  if(p){renderProject(p);if(cur==='project')window.scrollTo(0,0);show('project')}
+  else if(h==='verification')show('verify');
+  else show('home',()=>{const el=h&&document.getElementById(h);if(el)el.scrollIntoView({behavior:cur==='home'?'smooth':'auto',block:'start'});else if(!h)window.scrollTo(0,0)})}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.hasAttribute('data-rent')){const t=$('#fh-type');if(t)t.value='Rental home'}const h=a.getAttribute('href');if(h===location.hash){e.preventDefault();route()}});
+window.addEventListener('hashchange',route);
+
+/* ---------- Scroll behaviour ---------- */
+const nav=$('#nav'),words=$$('#words .word');let tick=false;
+function onScroll(){tick=false;const y=window.scrollY,vh=innerHeight;nav.classList.toggle('solid',cur!=='home'?y>innerHeight*.7||cur==='verify':y>vh*.82);
+  if(cur!=='home')return;let best=null,bd=1e9;
+  words.forEach((w,i)=>{const r=w.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;const mid=r.top+r.height/2,d=Math.abs(mid-vh*.5),t=(mid-vh*.5)/vh;
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches)w.firstElementChild.nextElementSibling.style.transform=`translateX(${(i%2?-1:1)*t*90}px)`;if(d<bd){bd=d;best=w}});
+  if(best&&bd<vh*.6)words.forEach(w=>w.classList.toggle('on',w===best));
+  let on='';['about','developments','process','why','enquire'].forEach(id=>{if(document.getElementById(id).getBoundingClientRect().top<vh*.4)on=id});
+  $$('.nav ul a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+on))}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+function closeMenu(){document.body.classList.remove('menu-open');$('#menu').classList.remove('open');$('#burger').setAttribute('aria-expanded','false')}
+$('#burger').onclick=()=>{const o=!$('#menu').classList.contains('open');$('#menu').classList.toggle('open',o);document.body.classList.toggle('menu-open',o);$('#burger').setAttribute('aria-expanded',o)};
+let hp=0;function heroProj(d){hp=(hp+d+PROJECTS.length)%PROJECTS.length;const p=PROJECTS[hp];$('#hsPlan').innerHTML=plate(p.seed+2,'floor',true);
+  $('#hsProj').href='#'+p.id;$('#hsProj').innerHTML=`<span>${esc(p.name)}<small>${p.type}</small></span><figure class="plate"><img class="slotvid" src="${p.img}" alt=""></figure>`}
+$('#hsPrev').onclick=()=>heroProj(-1);$('#hsNext').onclick=()=>heroProj(1);heroProj(0);
+function fitGiant(){const g=$('#giant'),W=g.parentElement.clientWidth,gut=g.offsetLeft,target=W-2*gut-(W>860?200:0),r=document.createRange();r.selectNodeContents(g);const tw=r.getBoundingClientRect().width;if(tw>0)g.style.fontSize=(parseFloat(getComputedStyle(g).fontSize)*target/tw)+'px'}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)$$('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const pv=$('#procVid');new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const r=pv.play();if(r&&r.catch)r.catch(()=>{})}else pv.pause()}),{threshold:.2}).observe(pv)}
+$$('.why ol li').forEach((l,i)=>{l.tabIndex=0;const go=()=>{whyHold=Date.now()+9000;if(whyI!==i)whyScene(i)};l.addEventListener('mouseenter',go);l.addEventListener('focus',go);l.addEventListener('click',go)});
+whyScene(0);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{const r=$('#whyFx').getBoundingClientRect();if(Date.now()>whyHold&&r.bottom>0&&r.top<innerHeight)whyScene((whyI+1)%6)},4400);
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,n=+el.dataset.count,t0=performance.now(),step=t=>{const p=Math.min(1,(t-t0)/1400),q=1-Math.pow(1-p,3);el.textContent=Math.round(n*q);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});$$('[data-count]').forEach(el=>cio.observe(el))}
+fitGiant();addEventListener('resize',fitGiant);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitGiant);
+
+/* ---------- Boot ---------- */
+PROJECTS.forEach(p=>p.typeLabel=(TYPES.find(t=>t[0]===p.cat)||[])[1]);
+fillPlates();
+chips($('#devChips'),TYPES,'all',renderDev);renderDev('all');
+chips($('#findWhy'),[['home','A home to live in'],['land','Land to buy'],['rent','A house to rent'],['invest','An investment'],['business','A space for business']],'home',v=>{fWhy=v;renderFind()});
+chips($('#findType'),[['all','Any'],...TYPES.slice(1)],'all',v=>{fType=v;renderFind()});renderFind();
+$('#rail').innerHTML=STAGES.map((s,i)=>`<button role="tab" data-i="${i}"><span>${String(i+1).padStart(2,'0')}</span><b>${s[0]}</b></button>`).join('');
+$('#rail').onclick=e=>{const b=e.target.closest('button');if(b)setStage(+b.dataset.i)};
+$('#rail').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();setStage(stage+(e.key==='ArrowRight'?1:-1));$$('#rail button')[stage].focus()}};
+$('#pPrev').onclick=()=>setStage(stage-1);$('#pNext').onclick=()=>setStage(stage+1);setStage(0);
+chips($('#mapChips'),LAYERS.map(l=>[l[0],l[1]]),'landmarks',setLayer);renderMap();
+$('#map').addEventListener('click',e=>{const p=e.target.closest('.pin');if(p){tourHold=Date.now()+15000;focusPin(p.dataset.i)}});
+$('#map').addEventListener('keydown',e=>{const p=e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();focusPin(p.dataset.i)}});
+$('#places').onclick=e=>{const b=e.target.closest('button');if(b){tourHold=Date.now()+15000;focusPin(b.dataset.i)}};
+if('IntersectionObserver'in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.25}).observe($('.map'))}else $('.map').classList.add('in');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(mapTour,2800);
+lazyVideos();$('#galFilm').onclick=()=>film(true);$('#lbClose').onclick=()=>film(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#lb').hidden)film(false)});
+bindForm($('#formHome'),'fh','');
+const tag=' <span class="tbv">To verify</span>';
+$('#contactBlock').innerHTML=SITE.placeholder?`<div><dt>Enquiries</dt><dd>Fill in the form and our team will contact you.</dd></div><div><dt>Phone and WhatsApp</dt><dd>Available here soon</dd></div><div><dt>Office</dt><dd>Mysuru, Karnataka</dd></div>`
+ :`<div><dt>Call</dt><dd><a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a></dd></div><div><dt>WhatsApp</dt><dd><a target="_blank" rel="noopener" href="${waLink('Hello AZ Builders, I would like to know more about your developments.')}">Message our team</a></dd></div><div><dt>Email</dt><dd><a href="mailto:${SITE.email}">${SITE.email}</a></dd></div><div><dt>Office</dt><dd>Mysuru, Karnataka</dd></div>`;
+$('#footDev').innerHTML=PROJECTS.map(p=>`<li><a href="#${p.id}">${esc(p.name)}</a></li>`).join('');
+$('#footContact').innerHTML=SITE.placeholder?`<li><a href="#enquire">Send an enquiry</a></li><li>Mysuru, Karnataka</li><li>Instagram</li>`:`<li><a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a></li><li><a target="_blank" rel="noopener" href="${waLink('Hello AZ Builders')}">WhatsApp</a></li><li><a href="mailto:${SITE.email}">${SITE.email}</a></li><li>Mysuru, Karnataka</li><li>Instagram</li>`;
+$('#waFloat').href=waLink('Hello AZ Builders, I would like to know more about your developments.');
+$('#vBody').innerHTML=VERIFY.map(v=>`<tr><td>${v[0]}</td><td>${v[1]}</td><td>${v[2]}</td><td><span class="tbv">Open</span></td></tr>`).join('');
+/* reveal only what starts below the fold; everything is visible without script */
+if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  $$('.rev').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre');io.observe(el)}});setTimeout(()=>$$('.pre').forEach(el=>el.classList.remove('pre')),6000)}
+if(location.hash)route();onScroll();
+</script>
+</body>
+</html>
