@@ -511,7 +511,7 @@ form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px}
 <script>
 /* ---------- Content (kept apart from presentation; add a development by adding one object) ---------- */
 /* Set the real details here and switch placeholder to false: phone, WhatsApp and email then appear across the site. */
-const SITE={phoneDisplay:'+91 91877 73353',phoneHref:'+919187773353',whatsapp:'919187773353',email:'azbuilderssupport8989@gmail.com',instagram:'azbuilders_',placeholder:false};
+const SITE={phoneDisplay:'+91 91877 73353',phoneHref:'+919187773353',whatsapp:'919187773353',email:'azbuilderssupport8989@gmail.com',instagram:'azbuilders_',sheet:'https://script.google.com/macros/s/AKfycbxA-pWw-scAzFGT6A2KXVWU_rGTM6cqrSa8YMY0OHq861-2c5xlCcAWd9xvgtcBIm0wqw/exec',placeholder:false};
 if(SITE.placeholder)document.documentElement.classList.add('nocontact');
 const TYPES=[['all','All'],['residential','Residential Projects'],['villas','Villas'],['plots','Residential Plots'],['apartments','Apartments'],['commercial','Commercial']];
 const PROJECTS=[
@@ -732,10 +732,12 @@ function bindForm(host,id,project){
     err('email',!d.email||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)?'':'That email address looks incomplete.');
     if(!ok)return;
     const msg=`Hello AZ Builders, I am ${d.name.trim()}. I would like to enquire about ${d.project==='Not sure yet'?'your developments':d.project} (${d.type}).${d.msg?' '+d.msg.trim():''} Please call me on ${d.phone.trim()}.`;
-    host.innerHTML=`<div class="ok" role="status"><div class="mark">✓</div><h3>Thank you, ${esc(d.name.trim().split(' ')[0])}.</h3>
-      <p>${SITE.placeholder?'Our online enquiry desk is being connected, so this message has not reached the team yet. Please try again shortly.':`Your details are ready. Tap Continue on WhatsApp to send them to the AZ Builders team, or call us on <a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a>.`}</p>
+    const done=sent=>{host.innerHTML=`<div class="ok" role="status"><div class="mark">✓</div><h3>Thank you, ${esc(d.name.trim().split(' ')[0])}.</h3>
+      <p>${sent?'Your enquiry has reached the AZ Builders team. We will call you back shortly.':`We could not send this online just now. Tap Continue on WhatsApp to send it to the AZ Builders team, or call us on <a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a>.`}</p>
       <div class="acts"><a class="btn wa-only" target="_blank" rel="noopener" href="${waLink(msg)}">Continue on WhatsApp <i>→</i></a><button class="btn ghost" type="button" data-again>Send another enquiry</button></div></div>`;
-    $('[data-again]',host).onclick=()=>bindForm(host,id,project)});
+    $('[data-again]',host).onclick=()=>bindForm(host,id,project)};
+    const btn=$('button[type=submit]',f);btn.disabled=true;btn.textContent='Sending…';
+    fetch(SITE.sheet,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:d.name.trim(),phone:d.phone.trim(),email:d.email||'',project:d.project||'',type:d.type||'',msg:d.msg||'',page:location.href})}).then(()=>done(true),()=>done(false))});
 }
 
 /* ---------- Project detail ---------- */
