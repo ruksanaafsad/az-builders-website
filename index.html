@@ -78,12 +78,12 @@ section{position:relative} .sheet{display:flex;justify-content:space-between;gap
 @media (max-width:860px){.wa{right:14px;bottom:14px;width:52px;height:52px}.wa span{display:none}}
 @media (prefers-reduced-motion:reduce){.wa::before{animation:none;display:none}.wa{transition:none}}
 
-.callf{position:fixed;right:20px;bottom:88px;z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--gold-soft);text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28),0 0 0 2px var(--gold);transition:transform .25s ease,background .25s,color .25s}
+.callf{position:fixed;left:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--gold-soft);text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.28),0 0 0 2px var(--gold);transition:transform .25s ease,background .25s,color .25s}
 .callf:hover,.callf:focus-visible{transform:scale(1.08);background:var(--gold);color:var(--ink)}
 .callf svg{width:24px;height:24px;display:block}
-.callf span{position:absolute;right:68px;top:50%;transform:translateY(-50%) translateX(6px);white-space:nowrap;background:var(--ink);color:var(--ivory);font:500 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;border:1px solid var(--gold);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.callf span{position:absolute;left:68px;top:50%;transform:translateY(-50%) translateX(-6px);white-space:nowrap;background:var(--ink);color:var(--ivory);font:500 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;border:1px solid var(--gold);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 .callf:hover span,.callf:focus-visible span{opacity:1;transform:translateY(-50%)}
-@media (max-width:860px){.callf{right:14px;bottom:78px;width:52px;height:52px}.callf span{display:none}}
+@media (max-width:860px){.callf{left:14px;bottom:14px;width:52px;height:52px}.callf span{display:none}}
 @media (prefers-reduced-motion:reduce){.callf{transition:none}}
 .nocontact .callf{display:none!important}
 .nocontact .wa,.nocontact .wa-only{display:none!important}
