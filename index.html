@@ -511,7 +511,7 @@ form.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px}
 <script>
 /* ---------- Content (kept apart from presentation; add a development by adding one object) ---------- */
 /* Set the real details here and switch placeholder to false: phone, WhatsApp and email then appear across the site. */
-const SITE={phoneDisplay:'+91 00000 00000',phoneHref:'+910000000000',whatsapp:'910000000000',email:'hello@example.com',placeholder:true};
+const SITE={phoneDisplay:'+91 91877 73353',phoneHref:'+919187773353',whatsapp:'919187773353',email:'azbuilderssupport8989@gmail.com',instagram:'azbuilders',placeholder:false};
 if(SITE.placeholder)document.documentElement.classList.add('nocontact');
 const TYPES=[['all','All'],['residential','Residential Projects'],['villas','Villas'],['plots','Residential Plots'],['apartments','Apartments'],['commercial','Commercial']];
 const PROJECTS=[
@@ -733,7 +733,7 @@ function bindForm(host,id,project){
     if(!ok)return;
     const msg=`Hello AZ Builders, I am ${d.name.trim()}. I would like to enquire about ${d.project==='Not sure yet'?'your developments':d.project} (${d.type}).${d.msg?' '+d.msg.trim():''} Please call me on ${d.phone.trim()}.`;
     host.innerHTML=`<div class="ok" role="status"><div class="mark">✓</div><h3>Thank you, ${esc(d.name.trim().split(' ')[0])}.</h3>
-      <p>${SITE.placeholder?'Our online enquiry desk is being connected, so this message has not reached the team yet. Please try again shortly.':'Your enquiry is on its way to the AZ Builders team. We will call you back shortly.'}</p>
+      <p>${SITE.placeholder?'Our online enquiry desk is being connected, so this message has not reached the team yet. Please try again shortly.':`Your details are ready. Tap Continue on WhatsApp to send them to the AZ Builders team, or call us on <a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a>.`}</p>
       <div class="acts"><a class="btn wa-only" target="_blank" rel="noopener" href="${waLink(msg)}">Continue on WhatsApp <i>→</i></a><button class="btn ghost" type="button" data-again>Send another enquiry</button></div></div>`;
     $('[data-again]',host).onclick=()=>bindForm(host,id,project)});
 }
@@ -815,7 +815,7 @@ const tag=' <span class="tbv">To verify</span>';
 $('#contactBlock').innerHTML=SITE.placeholder?`<div><dt>Enquiries</dt><dd>Fill in the form and our team will contact you.</dd></div><div><dt>Phone and WhatsApp</dt><dd>Available here soon</dd></div><div><dt>Office</dt><dd>Mysuru, Karnataka</dd></div>`
  :`<div><dt>Call</dt><dd><a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a></dd></div><div><dt>WhatsApp</dt><dd><a target="_blank" rel="noopener" href="${waLink('Hello AZ Builders, I would like to know more about your developments.')}">Message our team</a></dd></div><div><dt>Email</dt><dd><a href="mailto:${SITE.email}">${SITE.email}</a></dd></div><div><dt>Office</dt><dd>Mysuru, Karnataka</dd></div>`;
 $('#footDev').innerHTML=PROJECTS.map(p=>`<li><a href="#${p.id}">${esc(p.name)}</a></li>`).join('');
-$('#footContact').innerHTML=SITE.placeholder?`<li><a href="#enquire">Send an enquiry</a></li><li>Mysuru, Karnataka</li><li>Instagram</li>`:`<li><a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a></li><li><a target="_blank" rel="noopener" href="${waLink('Hello AZ Builders')}">WhatsApp</a></li><li><a href="mailto:${SITE.email}">${SITE.email}</a></li><li>Mysuru, Karnataka</li><li>Instagram</li>`;
+$('#footContact').innerHTML=SITE.placeholder?`<li><a href="#enquire">Send an enquiry</a></li><li>Mysuru, Karnataka</li><li>Instagram</li>`:`<li><a href="tel:${SITE.phoneHref}">${SITE.phoneDisplay}</a></li><li><a target="_blank" rel="noopener" href="${waLink('Hello AZ Builders')}">WhatsApp</a></li><li><a href="mailto:${SITE.email}">${SITE.email}</a></li><li>Mysuru, Karnataka</li><li><a target="_blank" rel="noopener" href="https://www.instagram.com/${SITE.instagram}/">Instagram</a></li>`;
 $('#waFloat').href=waLink('Hello AZ Builders, I would like to know more about your developments.');
 $('#vBody').innerHTML=VERIFY.map(v=>`<tr><td>${v[0]}</td><td>${v[1]}</td><td>${v[2]}</td><td><span class="tbv">Open</span></td></tr>`).join('');
 /* reveal only what starts below the fold; everything is visible without script */
