@@ -1,0 +1,148 @@
+var T = {
+  en: {
+    menuBody: 'Thank you for contacting AZ Builders, Mysuru. How may we assist you today?',
+    menuButton: 'Choose an option',
+    buy: 'Buy a property', rent: 'Rent a home', talk: 'Talk to our team', site: 'Visit our website',
+    askBudgetBuy: 'Certainly. To suggest the right options, may I know your budget? Please type the amount, for example: 60 lakh.',
+    askBudgetRent: 'Certainly. What monthly rent would suit you? Please type the amount, for example: 15,000.',
+    egBuy: '60 lakh', egRent: '15,000',
+    badBudget: 'Sorry, I could not read that as an amount. Please type it in numbers, for example: {eg}.',
+    askType: 'Thank you. What kind of property are you looking for?',
+    askArea: 'Noted. Which area of Mysuru would you prefer?',
+    askOtherArea: 'Please type the name of the area you prefer.',
+    askName: 'Thank you. Lastly, please share your full name so that our team can address you correctly.',
+    askNameTalk: 'Certainly. Please share your full name so that our team can address you correctly.',
+    badName: 'Sorry, I did not catch your name. Please type your name, for example: Rahul Kumar.',
+    choose: 'Choose',
+    thanks: 'Thank you{name}.',
+    summaryHead: 'Here is what we have noted:',
+    lNeed: 'Requirement', lType: 'Property', lBudget: 'Budget', lRent: 'Monthly rent', lArea: 'Preferred area',
+    vBuy: 'Buy a property', vRent: 'Rent a home',
+    done: 'Our team will call you on this number shortly with suitable options. For anything urgent, please call ' + CALL_NUMBER + '.',
+    doneTalk: 'Our team will call you on this number shortly. For anything urgent, please call ' + CALL_NUMBER + '.',
+    passed: 'Thank you for your message. This is the AZ Builders automated assistant, so I have passed your message to our team, who will reply to you here shortly. Meanwhile, you may choose an option below.',
+    siteMsg: 'You can see our work here: ' + SITE_URL + '\n\nSend "menu" any time to start again.',
+    retry: 'Sorry, I did not understand that. Please tap the button below and select one option.',
+    textOnly: 'Sorry, I can read only text messages here. Please type your reply, or send "menu" to start again.'
+  },
+  kn: {
+    menuBody: 'AZ Builders, ಮೈಸೂರು ಅನ್ನು ಸಂಪರ್ಕಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು. ನಾವು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?',
+    menuButton: 'ಆಯ್ಕೆ ಮಾಡಿ',
+    buy: 'ಆಸ್ತಿ ಖರೀದಿ', rent: 'ಮನೆ ಬಾಡಿಗೆಗೆ', talk: 'ನಮ್ಮ ತಂಡದೊಂದಿಗೆ ಮಾತು', site: 'ವೆಬ್‌ಸೈಟ್ ನೋಡಿ',
+    askBudgetBuy: 'ಖಂಡಿತ. ಸೂಕ್ತ ಆಯ್ಕೆಗಳನ್ನು ಸೂಚಿಸಲು, ದಯವಿಟ್ಟು ನಿಮ್ಮ ಬಜೆಟ್ ತಿಳಿಸಿ. ಉದಾಹರಣೆಗೆ: 60 ಲಕ್ಷ.',
+    askBudgetRent: 'ಖಂಡಿತ. ತಿಂಗಳಿಗೆ ಎಷ್ಟು ಬಾಡಿಗೆ ನಿಮಗೆ ಸೂಕ್ತ? ದಯವಿಟ್ಟು ಮೊತ್ತವನ್ನು ಟೈಪ್ ಮಾಡಿ. ಉದಾಹರಣೆಗೆ: 15,000.',
+    egBuy: '60 ಲಕ್ಷ', egRent: '15,000',
+    badBudget: 'ಕ್ಷಮಿಸಿ, ಮೊತ್ತ ಅರ್ಥವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಅಂಕಿಗಳಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ. ಉದಾಹರಣೆಗೆ: {eg}.',
+    askType: 'ಧನ್ಯವಾದಗಳು. ನೀವು ಯಾವ ರೀತಿಯ ಆಸ್ತಿ ಹುಡುಕುತ್ತಿದ್ದೀರಿ?',
+    askArea: 'ಸರಿ. ಮೈಸೂರಿನ ಯಾವ ಪ್ರದೇಶವನ್ನು ನೀವು ಬಯಸುತ್ತೀರಿ?',
+    askOtherArea: 'ದಯವಿಟ್ಟು ನಿಮಗೆ ಬೇಕಾದ ಪ್ರದೇಶದ ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ.',
+    askName: 'ಧನ್ಯವಾದಗಳು. ಕೊನೆಯದಾಗಿ, ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ತಿಳಿಸಿ.',
+    askNameTalk: 'ಖಂಡಿತ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ತಿಳಿಸಿ.',
+    badName: 'ಕ್ಷಮಿಸಿ, ನಿಮ್ಮ ಹೆಸರು ಸ್ಪಷ್ಟವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ. ಉದಾಹರಣೆಗೆ: ರಾಹುಲ್ ಕುಮಾರ್.',
+    choose: 'ಆಯ್ಕೆ ಮಾಡಿ',
+    thanks: 'ಧನ್ಯವಾದಗಳು{name}.',
+    summaryHead: 'ನಾವು ದಾಖಲಿಸಿಕೊಂಡ ವಿವರಗಳು:',
+    lNeed: 'ಅಗತ್ಯ', lType: 'ಆಸ್ತಿ', lBudget: 'ಬಜೆಟ್', lRent: 'ತಿಂಗಳ ಬಾಡಿಗೆ', lArea: 'ಪ್ರದೇಶ',
+    vBuy: 'ಆಸ್ತಿ ಖರೀದಿ', vRent: 'ಮನೆ ಬಾಡಿಗೆಗೆ',
+    done: 'ನಮ್ಮ ತಂಡ ಸೂಕ್ತ ಆಯ್ಕೆಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಈ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡುತ್ತದೆ. ತುರ್ತು ಇದ್ದರೆ ' + CALL_NUMBER + ' ಗೆ ಕರೆ ಮಾಡಿ.',
+    doneTalk: 'ನಮ್ಮ ತಂಡ ಶೀಘ್ರದಲ್ಲೇ ಈ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡುತ್ತದೆ. ತುರ್ತು ಇದ್ದರೆ ' + CALL_NUMBER + ' ಗೆ ಕರೆ ಮಾಡಿ.',
+    passed: 'ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ಇದು AZ Builders ಸ್ವಯಂಚಾಲಿತ ಸಹಾಯಕ. ನಿಮ್ಮ ಸಂದೇಶವನ್ನು ನಮ್ಮ ತಂಡಕ್ಕೆ ತಲುಪಿಸಲಾಗಿದೆ; ಅವರು ಶೀಘ್ರದಲ್ಲೇ ಇಲ್ಲಿ ಉತ್ತರಿಸುತ್ತಾರೆ. ಅಲ್ಲಿಯವರೆಗೆ ಕೆಳಗಿನ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಬಹುದು.',
+    siteMsg: 'ನಮ್ಮ ಕೆಲಸವನ್ನು ಇಲ್ಲಿ ನೋಡಿ: ' + SITE_URL + '\n\nಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು "menu" ಎಂದು ಕಳುಹಿಸಿ.',
+    retry: 'ಕ್ಷಮಿಸಿ, ಅರ್ಥವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಬಟನ್ ಒತ್ತಿ ಒಂದು ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ.',
+    textOnly: 'ಕ್ಷಮಿಸಿ, ಇಲ್ಲಿ ಪಠ್ಯ ಸಂದೇಶಗಳನ್ನು ಮಾತ್ರ ಓದಬಹುದು. ದಯವಿಟ್ಟು ಟೈಪ್ ಮಾಡಿ, ಅಥವಾ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು "menu" ಎಂದು ಕಳುಹಿಸಿ.'
+  }
+};
+var LANG_PROMPT = 'Welcome to AZ Builders, Mysuru. Please choose your language.\nAZ Builders, ಮೈಸೂರು ಗೆ ಸ್ವಾಗತ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಭಾಷೆ ಆಯ್ಕೆ ಮಾಡಿ.';
+var RESET_WORDS = ['menu', 'hi', 'hello', 'hey', 'start', 'ಮೆನು', 'ನಮಸ್ಕಾರ', 'ನಮಸ್ತೆ'];
+var NOT_NAMES = ['sorry', 'ok', 'okay', 'k', 'yes', 'no', 'ya', 'yeah', 'nope', 'thanks', 'thank you', 'what', 'why', 'who', 'how',
+  'nothing', 'none', 'no need', 'skip', 'na', 'nil', 'hmm', 'fine', 'good', 'later', 'not now', 'name', 'my name', 'test',
+  'ಕ್ಷಮಿಸಿ', 'ಸರಿ', 'ಹೌದು', 'ಇಲ್ಲ', 'ಧನ್ಯವಾದ', 'ಧನ್ಯವಾದಗಳು', 'ಬೇಡ', 'ಏನು'];
+
+/* ---------- pure conversation logic: (state, incoming) -> {state, out[], lead} ---------- */
+function label_(list, id, lang) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i][lang]; return ''; }
+function rows_(list, lang) { return list.map(function (x) { return { id: x.id, title: x[lang] }; }); }
+function menuMsg_(lang) {
+  var t = T[lang];
+  return { kind: 'list', body: t.menuBody, button: t.menuButton,
+    rows: [{ id: 'buy', title: t.buy }, { id: 'rent', title: t.rent }, { id: 'talk', title: t.talk }, { id: 'site', title: t.site }] };
+}
+function langMsg_() { return { kind: 'buttons', body: LANG_PROMPT, buttons: [{ id: 'lang_en', title: 'English' }, { id: 'lang_kn', title: 'ಕನ್ನಡ' }] }; }
+function clip_(s, n) { return String(s || '').replace(/\s+/g, ' ').trim().slice(0, n); }
+function isAmount_(s) { return /[0-9೦-೯]/.test(s) || /lakh|lac|crore|\bcr\b|thousand|ಲಕ್ಷ|ಕೋಟಿ|ಸಾವಿರ/i.test(s); }
+function cleanName_(s) {
+  var n = clip_(s, 60).replace(/^(my name is|myself|i am|i'm|this is|name is|name[:\-]?|ನನ್ನ ಹೆಸರು)\s+/i, '').replace(/[.,!]+$/, '').trim();
+  if (n.length < 2 || /[0-9?@\/]/.test(n) || n.split(' ').length > 5) return '';
+  if (!/[A-Za-zಀ-೿ऀ-ॿ؀-ۿ]{2}/.test(n)) return '';
+  if (NOT_NAMES.indexOf(n.toLowerCase()) >= 0) return '';
+  return n;
+}
+function summary_(state, lang) {
+  var t = T[lang], rent = state.intent === 'Rent', lines = [];
+  lines.push('• ' + t.lNeed + ': ' + (rent ? t.vRent : t.vBuy));
+  if (state.typeId) lines.push('• ' + t.lType + ': ' + label_(TYPES, state.typeId, lang));
+  if (state.budget) lines.push('• ' + (rent ? t.lRent : t.lBudget) + ': ' + state.budget);
+  if (state.area) lines.push('• ' + t.lArea + ': ' + (state.areaId ? label_(AREAS, state.areaId, lang) : state.area));
+  return t.summaryHead + '\n' + lines.join('\n');
+}
+
+function step_(state, inc) {
+  state = state || {};
+  var text = clip_(inc.text, 300), choice = inc.choice || '';
+  if (!state.lang && choice !== 'lang_en' && choice !== 'lang_kn') return { state: { step: 'lang' }, out: [langMsg_()] };
+  if (text && RESET_WORDS.indexOf(text.toLowerCase()) >= 0) return { state: { step: 'lang' }, out: [langMsg_()] };
+  if (choice === 'lang_en' || choice === 'lang_kn') {
+    var l = choice === 'lang_en' ? 'en' : 'kn';
+    return { state: { lang: l, step: 'menu' }, out: [menuMsg_(l)] };
+  }
+  var lang = state.lang, t = T[lang];
+  var say = function (b) { return { kind: 'text', body: b }; };
+  var typeList = function () { return { kind: 'list', body: t.askType, button: t.choose, rows: rows_(TYPES, lang) }; };
+  var areaList = function () { return { kind: 'list', body: t.askArea, button: t.choose, rows: rows_(AREAS, lang) }; };
+  var again = function (msg) { msg.body = t.retry + '\n\n' + msg.body; return { state: state, out: [msg] }; };
+
+  switch (state.step) {
+    case 'menu':
+      if (choice === 'buy') return { state: { lang: lang, step: 'budget', intent: 'Buy' }, out: [say(t.askBudgetBuy)] };
+      if (choice === 'rent') return { state: { lang: lang, step: 'budget', intent: 'Rent' }, out: [say(t.askBudgetRent)] };
+      if (choice === 'talk') return { state: { lang: lang, step: 'name', intent: 'Talk to team' }, out: [say(t.askNameTalk)] };
+      if (choice === 'site') return { state: { lang: lang, step: 'menu' }, out: [say(t.siteMsg)] };
+      if (text.length >= 4) {                      // a typed question: hand it to the team instead of ignoring it
+        var m = menuMsg_(lang); m.body = t.passed;
+        return { state: state, out: [m], lead: { name: clip_(inc.profile, 60), intent: 'Message', type: '', budget: '', area: '',
+          message: text, lang: lang === 'kn' ? 'Kannada' : 'English' } };
+      }
+      return again(menuMsg_(lang));
+    case 'budget':
+      if (!text) return { state: state, out: [say(t.textOnly)] };
+      if (!isAmount_(text) && !state.tries) { state.tries = 1; return { state: state, out: [say(t.badBudget.replace('{eg}', state.intent === 'Rent' ? t.egRent : t.egBuy))] }; }
+      state.tries = 0; state.budget = clip_(text, 80);
+      if (state.intent === 'Buy') { state.step = 'type'; return { state: state, out: [typeList()] }; }
+      state.step = 'area'; return { state: state, out: [areaList()] };
+    case 'type':
+      if (!label_(TYPES, choice, 'en')) return again(typeList());
+      state.type = label_(TYPES, choice, 'en'); state.typeId = choice; state.step = 'area';
+      return { state: state, out: [areaList()] };
+    case 'area':
+      if (choice === 'other') { state.step = 'area_text'; return { state: state, out: [say(t.askOtherArea)] }; }
+      if (!label_(AREAS, choice, 'en')) return again(areaList());
+      state.area = label_(AREAS, choice, 'en'); state.areaId = choice; state.step = 'name';
+      return { state: state, out: [say(t.askName)] };
+    case 'area_text':
+      if (!text) return { state: state, out: [say(t.textOnly)] };
+      state.area = clip_(text, 80); state.step = 'name';
+      return { state: state, out: [say(t.askName)] };
+    case 'name':
+      if (!text) return { state: state, out: [say(t.textOnly)] };
+      var name = cleanName_(text);
+      if (!name && !state.tries) { state.tries = 1; return { state: state, out: [say(t.badName)] }; }
+      if (!name) name = cleanName_(inc.profile);   // second unclear answer: fall back to the WhatsApp profile name
+      var talk = state.intent === 'Talk to team';
+      var lead = { name: name, intent: state.intent, type: state.type || (state.intent === 'Rent' ? 'Rental home' : ''),
+        budget: state.budget || '', area: state.area || '', lang: lang === 'kn' ? 'Kannada' : 'English' };
+      var closing = t.thanks.replace('{name}', name ? ', ' + name : '') + (talk ? ' ' : ' ' + summary_(state, lang) + '\n\n') + (talk ? t.doneTalk : t.done);
+      return { state: { lang: lang, step: 'menu' }, out: [say(closing)], lead: lead };
+    default:
+      return { state: { lang: lang, step: 'menu' }, out: [menuMsg_(lang)] };
+  }
+}
+
