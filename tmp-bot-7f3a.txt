@@ -1,0 +1,228 @@
+/* AZ Builders: website enquiry form + WhatsApp menu bot (fixed replies, no AI).
+   Script property required: WA_TOKEN = WhatsApp Cloud API access token. */
+var HEAD = ['Date and time', 'Name', 'Phone', 'Email', 'Interested in', 'Property type', 'Message', 'Page'];
+var PHONE_ID = '1519368014587884';
+var PROXY_KEY = '__PROXY_KEY__';
+
+function sheet_() {
+  var sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  if (sh.getLastRow() === 0) {
+    sh.appendRow(HEAD);
+    sh.setFrozenRows(1);
+    sh.getRange(1, 1, 1, HEAD.length).setFontWeight('bold');
+  }
+  return sh;
+}
+
+function clean_(v) {
+  v = String(v == null ? '' : v).slice(0, 1000);
+  return /^[=+\-@]/.test(v) ? "'" + v : v;
+}
+
+function setup() {
+  sheet_();
+  UrlFetchApp.fetch('https://azbuilders.in/robots.txt', { muteHttpExceptions: true });
+}
+
+function doPost(e) {
+  var p = (e && e.parameter) || {};
+  if (p.k) {
+    if (p.k !== PROXY_KEY) return ContentService.createTextOutput('no');
+    try { handleWebhook_(JSON.parse(e.postData.contents)); } catch (err) { console.error(err); }
+    return ContentService.createTextOutput('ok');
+  }
+  if (p.website) return ContentService.createTextOutput('ok');
+  var lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    sheet_().appendRow([new Date(), clean_(p.name), clean_(p.phone), clean_(p.email), clean_(p.project), clean_(p.type), clean_(p.msg), clean_(p.page)]);
+  } finally {
+    lock.releaseLock();
+  }
+  return ContentService.createTextOutput('ok');
+}
+
+function doGet() {
+  return ContentService.createTextOutput('AZ Builders enquiry endpoint');
+}
+
+var GRAPH = 'https://graph.facebook.com/v25.0/';
+var SITE_URL = 'https://azbuilders.in';
+var CALL_NUMBER = '+91 91877 73353';
+var SESSION_SECONDS = 6 * 60 * 60;
+
+var AREAS = [
+  { id: 'rajivnagar', en: 'Rajiv Nagar', kn: 'ರಾಜೀವ್ ನಗರ' },
+  { id: 'udayagiri', en: 'Udayagiri', kn: 'ಉದಯಗಿರಿ' },
+  { id: 'bannimantap', en: 'Bannimantap', kn: 'ಬನ್ನಿಮಂಟಪ' },
+  { id: 'yadavagiri', en: 'Yadavagiri', kn: 'ಯಾದವಗಿರಿ' },
+  { id: 'other', en: 'Other area', kn: 'ಬೇರೆ ಪ್ರದೇಶ' },
+  { id: 'any', en: 'Any area', kn: 'ಯಾವುದೇ ಪ್ರದೇಶ' }
+];
+var TYPES = [
+  { id: 'villa', en: 'Villa', kn: 'ವಿಲ್ಲಾ' },
+  { id: 'apartment', en: 'Apartment', kn: 'ಅಪಾರ್ಟ್‌ಮೆಂಟ್' },
+  { id: 'plot', en: 'Residential plot', kn: 'ನಿವೇಶನ' },
+  { id: 'commercial', en: 'Commercial space', kn: 'ವಾಣಿಜ್ಯ ಸ್ಥಳ' }
+];
+var T = {
+  en: {
+    menuBody: 'Welcome to AZ Builders, Mysuru. How can we help you today?',
+    menuButton: 'Choose an option',
+    buy: 'Buy a property', rent: 'Rent a home', talk: 'Talk to our team', site: 'Visit our website',
+    askBudgetBuy: 'What is your budget? Please type it, for example: 60 lakh.',
+    askBudgetRent: 'What monthly rent are you looking at? Please type it, for example: 15,000.',
+    askType: 'What kind of property are you looking for?',
+    askArea: 'Which area of Mysuru do you prefer?',
+    askOtherArea: 'Please type the area you prefer.',
+    askName: 'May we have your name?',
+    choose: 'Choose',
+    done: 'Thank you, {name}. Our team will contact you shortly with suitable options.',
+    doneTalk: 'Thank you, {name}. Our team will contact you shortly. You can also call us on ' + CALL_NUMBER + '.',
+    site: 'Visit our website',
+    siteMsg: 'You can see our work here: ' + SITE_URL + '\n\nSend "menu" any time to start again.',
+    retry: 'Please choose one of the options, or send "menu" to start again.',
+    textOnly: 'Please reply with a text message, or send "menu" to start again.'
+  },
+  kn: {
+    menuBody: 'AZ Builders, ಮೈಸೂರು ಗೆ ಸ್ವಾಗತ. ನಾವು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?',
+    menuButton: 'ಆಯ್ಕೆ ಮಾಡಿ',
+    buy: 'ಆಸ್ತಿ ಖರೀದಿ', rent: 'ಮನೆ ಬಾಡಿಗೆಗೆ', talk: 'ನಮ್ಮ ತಂಡದೊಂದಿಗೆ ಮಾತು', site: 'ವೆಬ್‌ಸೈಟ್ ನೋಡಿ',
+    askBudgetBuy: 'ನಿಮ್ಮ ಬಜೆಟ್ ಎಷ್ಟು? ದಯವಿಟ್ಟು ಟೈಪ್ ಮಾಡಿ, ಉದಾಹರಣೆಗೆ: 60 ಲಕ್ಷ.',
+    askBudgetRent: 'ತಿಂಗಳಿಗೆ ಎಷ್ಟು ಬಾಡಿಗೆ ನೋಡುತ್ತಿದ್ದೀರಿ? ದಯವಿಟ್ಟು ಟೈಪ್ ಮಾಡಿ, ಉದಾಹರಣೆಗೆ: 15,000.',
+    askType: 'ನೀವು ಯಾವ ರೀತಿಯ ಆಸ್ತಿ ಹುಡುಕುತ್ತಿದ್ದೀರಿ?',
+    askArea: 'ಮೈಸೂರಿನ ಯಾವ ಪ್ರದೇಶ ನಿಮಗೆ ಇಷ್ಟ?',
+    askOtherArea: 'ದಯವಿಟ್ಟು ನಿಮಗೆ ಬೇಕಾದ ಪ್ರದೇಶವನ್ನು ಟೈಪ್ ಮಾಡಿ.',
+    askName: 'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ತಿಳಿಸಿ.',
+    choose: 'ಆಯ್ಕೆ ಮಾಡಿ',
+    done: 'ಧನ್ಯವಾದಗಳು, {name}. ನಮ್ಮ ತಂಡ ಸೂಕ್ತ ಆಯ್ಕೆಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ.',
+    doneTalk: 'ಧನ್ಯವಾದಗಳು, {name}. ನಮ್ಮ ತಂಡ ಶೀಘ್ರದಲ್ಲೇ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ. ನೀವು ' + CALL_NUMBER + ' ಗೆ ಕರೆ ಮಾಡಬಹುದು.',
+    siteMsg: 'ನಮ್ಮ ಕೆಲಸವನ್ನು ಇಲ್ಲಿ ನೋಡಿ: ' + SITE_URL + '\n\nಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು "menu" ಎಂದು ಕಳುಹಿಸಿ.',
+    retry: 'ದಯವಿಟ್ಟು ಒಂದು ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ, ಅಥವಾ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು "menu" ಎಂದು ಕಳುಹಿಸಿ.',
+    textOnly: 'ದಯವಿಟ್ಟು ಪಠ್ಯ ಸಂದೇಶ ಕಳುಹಿಸಿ, ಅಥವಾ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು "menu" ಎಂದು ಕಳುಹಿಸಿ.'
+  }
+};
+var LANG_PROMPT = 'Welcome to AZ Builders. Please choose your language.\nAZ Builders ಗೆ ಸ್ವಾಗತ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಭಾಷೆ ಆಯ್ಕೆ ಮಾಡಿ.';
+var RESET_WORDS = ['menu', 'hi', 'hello', 'hey', 'start', 'ಮೆನು', 'ನಮಸ್ಕಾರ', 'ನಮಸ್ತೆ'];
+
+/* ---------- pure conversation logic: (state, incoming) -> {state, out[], lead} ---------- */
+function label_(list, id, lang) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i][lang]; return ''; }
+function rows_(list, lang) { return list.map(function (x) { return { id: x.id, title: x[lang] }; }); }
+function menuMsg_(lang) {
+  var t = T[lang];
+  return { kind: 'list', body: t.menuBody, button: t.menuButton,
+    rows: [{ id: 'buy', title: t.buy }, { id: 'rent', title: t.rent }, { id: 'talk', title: t.talk }, { id: 'site', title: t.site }] };
+}
+function langMsg_() { return { kind: 'buttons', body: LANG_PROMPT, buttons: [{ id: 'lang_en', title: 'English' }, { id: 'lang_kn', title: 'ಕನ್ನಡ' }] }; }
+function clip_(s, n) { return String(s || '').replace(/\s+/g, ' ').trim().slice(0, n); }
+
+function step_(state, inc) {
+  state = state || {};
+  var text = clip_(inc.text, 300), choice = inc.choice || '';
+  if (!state.lang && choice !== 'lang_en' && choice !== 'lang_kn') return { state: { step: 'lang' }, out: [langMsg_()] };
+  if (text && RESET_WORDS.indexOf(text.toLowerCase()) >= 0) return { state: { step: 'lang' }, out: [langMsg_()] };
+  if (choice === 'lang_en' || choice === 'lang_kn') {
+    var l = choice === 'lang_en' ? 'en' : 'kn';
+    return { state: { lang: l, step: 'menu' }, out: [menuMsg_(l)] };
+  }
+  var lang = state.lang, t = T[lang];
+  var say = function (b) { return { kind: 'text', body: b }; };
+  var areaList = function () { return { kind: 'list', body: t.askArea, button: t.choose, rows: rows_(AREAS, lang) }; };
+  var again = function (msg) { return { state: state, out: [say(t.retry), msg] }; };
+
+  switch (state.step) {
+    case 'menu':
+      if (choice === 'buy') return { state: { lang: lang, step: 'budget', intent: 'Buy' }, out: [say(t.askBudgetBuy)] };
+      if (choice === 'rent') return { state: { lang: lang, step: 'budget', intent: 'Rent' }, out: [say(t.askBudgetRent)] };
+      if (choice === 'talk') return { state: { lang: lang, step: 'name', intent: 'Talk to team' }, out: [say(t.askName)] };
+      if (choice === 'site') return { state: { lang: lang, step: 'menu' }, out: [say(t.siteMsg)] };
+      return again(menuMsg_(lang));
+    case 'budget':
+      if (!text) return { state: state, out: [say(t.textOnly)] };
+      state.budget = clip_(text, 80);
+      if (state.intent === 'Buy') { state.step = 'type'; return { state: state, out: [{ kind: 'list', body: t.askType, button: t.choose, rows: rows_(TYPES, lang) }] }; }
+      state.step = 'area'; return { state: state, out: [areaList()] };
+    case 'type':
+      if (!label_(TYPES, choice, 'en')) return again({ kind: 'list', body: t.askType, button: t.choose, rows: rows_(TYPES, lang) });
+      state.type = label_(TYPES, choice, 'en'); state.step = 'area';
+      return { state: state, out: [areaList()] };
+    case 'area':
+      if (choice === 'other') { state.step = 'area_text'; return { state: state, out: [say(t.askOtherArea)] }; }
+      if (!label_(AREAS, choice, 'en')) return again(areaList());
+      state.area = label_(AREAS, choice, 'en'); state.step = 'name';
+      return { state: state, out: [say(t.askName)] };
+    case 'area_text':
+      if (!text) return { state: state, out: [say(t.textOnly)] };
+      state.area = clip_(text, 80); state.step = 'name';
+      return { state: state, out: [say(t.askName)] };
+    case 'name':
+      if (!text) return { state: state, out: [say(t.textOnly)] };
+      var name = clip_(text, 60);
+      var lead = { name: name, intent: state.intent, type: state.type || (state.intent === 'Rent' ? 'Rental home' : ''),
+        budget: state.budget || '', area: state.area || '', lang: lang === 'kn' ? 'Kannada' : 'English' };
+      var closing = (state.intent === 'Talk to team' ? t.doneTalk : t.done).replace('{name}', name);
+      return { state: { lang: lang, step: 'menu' }, out: [say(closing)], lead: lead };
+    default:
+      return { state: { lang: lang, step: 'menu' }, out: [menuMsg_(lang)] };
+  }
+}
+
+/* ---------- WhatsApp payloads ---------- */
+function payload_(to, m) {
+  var p = { messaging_product: 'whatsapp', to: to };
+  if (m.kind === 'text') { p.type = 'text'; p.text = { body: m.body, preview_url: true }; return p; }
+  p.type = 'interactive';
+  if (m.kind === 'buttons') {
+    p.interactive = { type: 'button', body: { text: m.body },
+      action: { buttons: m.buttons.map(function (b) { return { type: 'reply', reply: { id: b.id, title: b.title } }; }) } };
+  } else {
+    p.interactive = { type: 'list', body: { text: m.body },
+      action: { button: m.button, sections: [{ title: 'AZ Builders', rows: m.rows }] } };
+  }
+  return p;
+}
+function incoming_(msg) {
+  if (msg.type === 'text') return { text: msg.text && msg.text.body };
+  if (msg.type === 'interactive' && msg.interactive) {
+    var r = msg.interactive.button_reply || msg.interactive.list_reply;
+    return { choice: r && r.id };
+  }
+  if (msg.type === 'button' && msg.button) return { text: msg.button.text };
+  return { other: true };
+}
+
+/* ---------- Apps Script glue ---------- */
+function handleWebhook_(body) {
+  var props = PropertiesService.getScriptProperties();
+  var cache = CacheService.getScriptCache();
+  (body.entry || []).forEach(function (en) {
+    (en.changes || []).forEach(function (ch) {
+      var v = ch.value || {};
+      if (v.metadata && v.metadata.phone_number_id !== PHONE_ID) return;
+      (v.messages || []).forEach(function (msg) {
+        if (cache.get('m_' + msg.id)) return;            // Meta retries: handle each message once
+        cache.put('m_' + msg.id, '1', 3600);
+        var from = msg.from, key = 's_' + from, raw = cache.get(key);
+        var res = step_(raw ? JSON.parse(raw) : null, incoming_(msg));
+        cache.put(key, JSON.stringify(res.state), SESSION_SECONDS);
+        res.out.forEach(function (m) { send_(props, from, m); });
+        if (res.lead) saveLead_(from, res.lead);
+      });
+    });
+  });
+}
+function send_(props, to, m) {
+  UrlFetchApp.fetch(GRAPH + PHONE_ID + '/messages', {
+    method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+    headers: { Authorization: 'Bearer ' + props.getProperty('WA_TOKEN') },
+    payload: JSON.stringify(payload_(to, m))
+  });
+}
+function saveLead_(from, lead) {
+  var lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    var note = ['Budget: ' + lead.budget, 'Area: ' + lead.area, 'Language: ' + lead.lang]
+      .filter(function (s) { return !/: $/.test(s); }).join(' | ');
+    sheet_().appendRow([new Date(), clean_(lead.name), clean_('+' + from), '', clean_(lead.intent), clean_(lead.type), clean_(note), 'WhatsApp']);
+  } finally { lock.releaseLock(); }
+}
